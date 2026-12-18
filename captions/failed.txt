@@ -1,12 +1,3 @@
-J9Qmm1Z_7aU	YouTubeRequestFailed: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=J9Qmm1Z_7aU! This is most likely caused by:
-
-Request to YouTube failed:
-xFuLiKb84XM	YouTubeRequestFailed: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=xFuLiKb84XM! This is most likely caused by:
-
-Request to YouTube failed:
-guP6n5Ht6jY	YouTubeRequestFailed: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=guP6n5Ht6jY! This is most likely caused by:
-
-Request to YouTube failed:
+J9Qmm1Z_7aU	e] J9Qmm1Z_7aU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+xFuLiKb84XM	e] xFuLiKb84XM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+guP6n5Ht6jY	e] guP6n5Ht6jY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
