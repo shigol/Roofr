@@ -1,0 +1,12 @@
+J9Qmm1Z_7aU	YouTubeRequestFailed: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=J9Qmm1Z_7aU! This is most likely caused by:
+
+Request to YouTube failed:
+xFuLiKb84XM	YouTubeRequestFailed: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=xFuLiKb84XM! This is most likely caused by:
+
+Request to YouTube failed:
+guP6n5Ht6jY	YouTubeRequestFailed: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=guP6n5Ht6jY! This is most likely caused by:
+
+Request to YouTube failed:
