@@ -1,0 +1,77 @@
+## Your asks, and where each one is answered
+
+This is every request you made in the chat about this doc, with the chapter that answers it. I check this list before each update. "Done" means the chapter answers it. "Partly" and "Open" say what is missing and why.
+
+### The rules you set
+
+| Your ask | Where | Status |
+|---|---|---|
+| Read every Roofr video and article before writing (18 Dec) | All chapters. Only material from the last 12 months is used for new work | Done |
+| One place to read everything, not the chat (18 and 19 Dec) | This doc and the audio page, with the same text | Done |
+| Every answer in the chat also goes in the doc (19 Dec) | This list, plus the chapters below | Done |
+| Nothing older than 12 months (19 Dec) | All new work | Done |
+| A voice narrator, text and audio together, chapters always visible (18 and 19 Dec) | The audio page | Done |
+| No repeats, simple words, short and to the point (19 Dec) | Whole doc, rewritten in plain words on 19 Dec | Done |
+| Lists and pictures, make each point as easy as possible (19 Dec) | Whole doc, 14 pictures | Done |
+| Check that Roofr doesn't already have an idea before proposing it (19 Dec) | Marketing, AI, Your ideas, strategic gaps | Done, rechecked after your notes |
+| Judge it with the panel's eyes: CEO, Head of Growth, Product, CTO (18 Dec) | The case: "The four people, and the hardest question each may ask" | Done |
+| Don't tell me what to say in the room. Deep thinking and research only (19 Dec) | Whole doc | Done |
+
+### Roofr, the role and the people
+
+| Your ask | Where | Status |
+|---|---|---|
+| The role's mission, metrics and what already exists (18 Dec) | The job | Done |
+| The goal: double Roofr's yearly revenue in 12 months (18 Dec) | The case; The plan to double revenue | Done |
+| Everything the CEO says (18 Dec) | What Richy says | Done |
+| What the four interviewers think and say (19 Dec) | The four people you will meet; Roofr Builds | Done |
+| Who Roofr serves, and its segments (19 Dec) | Who Roofr serves | Done |
+| The main products, kept in mind through the doc (19 Dec) | Roofr in plain words | Done |
+| Proposal, trial proposal, measurement report and ESX files, simply (19 Dec) | Roofr in plain words: "The words you'll hear" | Done |
+| What payments run through Roofr, and can materials be ordered in one click (19 Dec) | Roofr in plain words; Against AccuLynx and JobNimbus: "Getting paid" | Done |
+| Every way Roofr makes money (19 Dec) | Roofr in plain words: "Every way Roofr makes money" | Done |
+| The price page, plans, the price change, features per plan, add-ons (19 Dec) | The price page; Add-ons; What the FAQs reveal | Done |
+| When a lead should go to a salesperson or account manager (19 Dec) | When a person should step in; Sales plus self-serve | Done |
+| Roofing is seasonal, so annual plans don't fit (19 Dec) | Seasonality | Done |
+| The roles in Roofr (19 Dec) | Team roles | Done |
+| Roofer Reddit threads about Roofr (18 Dec) | What roofers say on Reddit | Done |
+| Roofing systems (18 Dec) | What roofers feel: "One term to know" | Done |
+| Is Roofr running an affiliate program for roofers? (19 Dec) | Marketing and brand | Done |
+| Is the partner-led channel real? (19 Dec) | Sales plus self-serve | Done, corrected to what the job post says |
+
+### Market and rivals
+
+| Your ask | Where | Status |
+|---|---|---|
+| Who leads, second, third, and who is earlier (18 Dec) | The market: "Who leads, who is growing" | Done |
+| Revenue guesses, news, feature sets and price pages (18 Dec) | The market; What roofers would pay with rivals | Done. Revenue is labelled as an estimate where not public |
+| Could Claude, monday.com or Salesforce compete? (18 Dec) | The market | Done |
+| What is still hard to copy, now that software is cheap to build (18 Dec) | The market: "What is hard to copy" | Done |
+| What AccuLynx and JobNimbus have that Roofr doesn't (19 Dec) | Roofr against AccuLynx and JobNimbus | Done |
+| A separate, detailed chapter on the top two rivals, every word sourced, judged several times (19 Dec) | Roofr against AccuLynx and JobNimbus | Done, two review rounds |
+| Strategic gaps Roofr can win, not small features (19 Dec) | Same chapter: "The strategic gaps Roofr can win" | Done, rewritten after your note |
+| A clear gap table for running a bigger company, and the AI and buying gap (19 Dec) | Same chapter | Done |
+| A video on JobNimbus's 2026 releases (19 Dec) | Same chapter: "What they will probably do next" | Done |
+| What Roofr doesn't cover for big roofers (19 Dec) | What Roofr doesn't cover for big roofers | Done |
+
+### Growth work
+
+| Your ask | Where | Status |
+|---|---|---|
+| Best practices for sales plus self-serve, and the signs that call for a salesperson (18 and 19 Dec) | Sales plus self-serve | Done |
+| Activation: seven steps from signup to first payment, biggest drop first, self-serve against helped accounts, plus an adoption metric (19 Dec) | Activation | Done |
+| Make the setup team five times faster (19 Dec) | Activation; Your ideas | Done |
+| The AI Receptionist as a reason to keep paying in winter (19 Dec) | Seasonality | Done |
+| More ideas like the Receptionist, where roofers already pay someone else (18 Dec) | AI: "Where the receptionist idea could work again" | Done |
+| Marketing and brand ideas for roofers (19 Dec) | Marketing and brand | Done |
+| Rank everything Roofr does for its AI connector: what first, what last, in a table (19 Dec) | AI: "What the MCP should cover first, and last" | Done |
+| Your notes: onboarding through Claude, branding from the website, agents, one system for everything (18 Dec) | Your ideas, one by one | Done |
+| Answer the questions in chapter 13 inside chapter 13 (19 Dec) | The four people: "Short answers to the questions above" | Done |
+
+### Still open
+
+| Your ask | Status |
+|---|---|
+| "Why can't I add a team member before a payment method?" (18 Dec) | Open. Roofr's pricing page says every plan has unlimited users. Testing the signup needs a new Roofr account, which I won't create without your OK |
+| "Every PM pushes PRs" and leading by example (18 Dec) | Done in Your ideas: "A faster team", marked as your idea, not Roofr's words |
+| Remote work confirmed in writing (18 Dec) | Yours to handle with the recruiter. Not in the doc on purpose |
