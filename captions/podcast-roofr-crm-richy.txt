@@ -1,0 +1,934 @@
+[00:00] You're listening to the roofer report.
+[00:03] Tune in for exclusive interviews with roofing experts and insights
+[00:07] from leaders who walked the walk.
+[00:09] Grow with roofer and your host Pete McKendrick.
+[00:15] Hey everybody.
+[00:15] Welcome back to the roofer report.
+[00:17] I am your host Pete McKendrick.
+[00:19] I excited for this one.
+[00:20] Obviously we have a lot going on here at roofer over the last year or so.
+[00:25] And you know, a lot of new folks coming over to the roofer platform.
+[00:28] So we thought it would be a good, a good time and a good opportunity to have
+[00:33] our CEO Richie Nelson join us today and just talk a little bit about roofer,
+[00:37] the history of it and where we're going and you know, just intro himself for
+[00:41] anybody that doesn't really know Richie or hasn't had the opportunity to possibly
+[00:45] meet him along the way at an event.
+[00:47] So Richie, happy to have you excited to have you on the show.
+[00:50] Yeah.
+[00:50] Excited, excited to join.
+[00:52] Surprised it's taken me so long to get on the show.
+[00:54] It's been, I know when was our first episode?
+[00:58] I think that this is year two of us filming.
+[01:01] So I want to say October of 22, I think was our first
+[01:07] episode somewhere around there.
+[01:09] Yeah.
+[01:09] No, I'm super excited.
+[01:11] Um, excited for some questions from Pete and happy to give a quick
+[01:15] intro on myself and the business to start if that makes sense.
+[01:19] Yeah, absolutely.
+[01:20] I think for anyone that doesn't know Richie or doesn't really know the
+[01:23] history of roofer, I think it's a good time to just kind of dive into that
+[01:26] a little bit and so that people have a better understanding of how we
+[01:29] kind of got to where we are today.
+[01:32] Yeah.
+[01:32] So I don't know if anyone knows this, but I'm actually a roofing contractor by trade.
+[01:36] So first time on a roof, I was 12 years old with my uncle.
+[01:40] He woke me up and literally was Richie, wake up.
+[01:43] You're working for the family business by the afternoon.
+[01:45] I was on a roof.
+[01:46] Actually wasn't allowed on the roof.
+[01:48] I was only allowed on the ground.
+[01:50] Um, my, my mom and my aunt were like, Hey, you and your cousin, you're
+[01:55] allowed to be on the job site, but you're not allowed to climb in the ladder.
+[01:58] I mean, we were like 12 years old.
+[01:59] So, uh, every summer from when I was 12 till 24, I was on a roof banging on
+[02:06] shingles, as they call it that was back.
+[02:10] Oh God.
+[02:11] Couple decades ago.
+[02:12] And then I left the family business, took a job with a big roofing company.
+[02:16] And it was then when I realized really how broken and archaic some of the workflows
+[02:21] were, um, you know, I got a call into the office and we had a new
+[02:26] I'd have to drive out in person, sit in traffic for an hour, spend a
+[02:29] bunch of money on gas, just to go and measure the roof.
+[02:32] I go back to my boss and like, man, we can measure through, you know, satellite
+[02:36] imagery, like, why can't I just do this remotely?
+[02:39] And I'd come back to the office to, you know, create the proposal off of the
+[02:43] measurements and I'm horrible at math and you know, my math was wrong.
+[02:47] And then my boss would yell at me like, Hey, the profit was
+[02:49] horrible, you know, on this job.
+[02:51] Um, and I thought, why don't we just do this all digitally?
+[02:54] And, you know, they were somewhat stuck in their ways.
+[02:58] And, um, I saw that there really wasn't any platforms that did everything.
+[03:04] There was a lot of point solutions.
+[03:06] And so I had this vision of building out this end-to-end roofing platform
+[03:10] that kind of did everything and own the entire supply chain.
+[03:14] So I quit my job, sold my house and dumped everything I had into roofer.
+[03:18] I thought I had about one year of runway to build the business
+[03:21] after, um, selling my house in Toronto and quickly realized I had about six months.
+[03:27] Then I ran out of money and, and maxed out my line of credit about $20,000.
+[03:33] So back up against the wall, I eventually ran out of money.
+[03:36] And I still remember to this day, I walked into my parents' backyard and said,
+[03:40] well, I'm officially broke.
+[03:42] They looked at me.
+[03:42] They're like, are you asking us for money?
+[03:45] Like, no, I think I'm going to go the venture capital route.
+[03:48] Like, what is that?
+[03:50] I'm going to try to raise some investor money for roofer.
+[03:53] So that kind of led us down the path of, you know, raising venture capital.
+[03:57] And we got into a program called Y Combinator, which is basically, it's a venture
+[04:02] capital fund, they invest in your business and they put you through a, basically a
+[04:05] bootcamp.
+[04:07] And so we went through Y Combinator in 2017 and after the bootcamp, they
+[04:11] connect you, you present on something called demo day and there's about,
+[04:16] sorry, 900 or so investors that you're presenting in front of to potentially
+[04:23] get them to invest in your business.
+[04:25] So that's kind of the long winded way of how roofer started.
+[04:30] Now, I think it's an interesting, you know, start to roofer because I think so
+[04:34] many businesses that we see in this industry bootstrap it.
+[04:37] And because of that are limited in their capabilities and limited in their
+[04:41] ability to grow, you know, like I worked for one in the past, there's a number
+[04:45] of them out there right now that I know are, you know, battling every day to stay
+[04:49] alive in the industry and have a decent amount of customers, but, you know,
+[04:54] haven't gone that route or haven't had the ability to go that route.
+[04:57] So I think it's, it's really interesting that you chose to go that route up front
+[05:00] and the difference that it's made in the business long-term, you know, what, I
+[05:05] mean, was it just the lack of funding or was there other things that led to,
+[05:10] you know, saying like, Hey, we should take on some investment because, you
+[05:14] know, for the long-term vision of the business, it makes more sense.
+[05:18] Well, I had a chip on my shoulder at first, like I'm not raising venture
+[05:21] capital, I'm going to bootstrap this business myself.
+[05:24] And look, I think it's definitely possible to do that.
+[05:26] It makes it a lot harder, especially when trying to grow, you know, a SAS
+[05:31] technology company.
+[05:32] Um, so I was kind of forced into raising venture capital.
+[05:36] That wasn't the plan in the beginning.
+[05:38] Um, and I'm thankful, I wouldn't change anything.
+[05:42] I'm thankful it happened because I really, we wouldn't be here today.
+[05:46] If, if that didn't happen.
+[05:48] I mean, we've raised in close to around 34 million in venture capital at this point.
+[05:53] And, you know, it's, it's, it's allowed us to grow and build the platform that we
+[06:00] have today.
+[06:01] So, um, I wouldn't, I wouldn't change anything.
+[06:05] Yeah.
+[06:05] I mean, definitely the noticeable difference is the rate of growth for us.
+[06:09] You know, that the speed at which we've been able to grow and add folks to the
+[06:13] team and has been impressive to say the least.
+[06:17] And I'm, I know that the industry as a whole has taken notice of how quickly
+[06:20] we've risen, you know, because of that.
+[06:22] And I think a lot of it goes back to the fact of us having that capital that a
+[06:27] lot of these other companies don't have kind of maybe for the same reason, right?
+[06:31] It's a pride thing.
+[06:32] Hey, I'm going to just do this on my own.
+[06:35] And, and I think it hinders them a bit.
+[06:37] Um, you know, so, so talking about the history of it, like, what did you see early
+[06:42] on, I guess, when you were working in the industry, what did you see as some of the
+[06:46] most broken pieces?
+[06:48] And I, I agree with you, even when I started on the SaaS side of the business,
+[06:52] talking with roofers, they were very stuck in their ways.
+[06:55] Right.
+[06:55] And I think I don't think that they, they had seen success, maybe not the
+[07:00] success that some of our roofers are seeing now, but they saw success.
+[07:04] They were making money.
+[07:04] Like they didn't see a reason to use tech.
+[07:07] At the time.
+[07:08] And, you know, I think, you know, you looking at that and saying like, Hey,
+[07:12] there's an opportunity here.
+[07:14] It was a very, it was kind of a visionary approach, right?
+[07:17] Because at the time, no one really wanted to adopt tech.
+[07:20] Like it was a very, they were very stubborn.
+[07:23] You know, they didn't see a need for it.
+[07:24] They saw more, more as a, you know, a bell and whistle or something an
+[07:28] enterprise customer would use, like, you know, so building a product for a
+[07:32] smaller customer or smaller contractor.
+[07:34] I was kind of a, in my mind, a very visionary approach at that point in time.
+[07:39] Um, you know, what, what kind of guided you to say like, Hey, let's go for this.
+[07:43] Like, I really think people will, will go for it.
+[07:45] Like, I think people will use it.
+[07:48] So I mean, I was, I was experiencing the problems every single day.
+[07:52] As I mentioned, drive, driving out in person, sitting in traffic,
+[07:56] just to go get measurements.
+[07:57] Like I would spend 30% of my day literally just driving to these
+[08:01] places to be able to give a quote.
+[08:03] And I'm thinking if I just did this remotely, I could, I could
+[08:06] bang out 10 of these a day and I got, you know, if I keep the same
+[08:09] conversion rate, yeah, I'm going to sell.
+[08:11] I'll call it three roofs a day versus selling one.
+[08:14] Um, you know, the pen and paper proposals just didn't look professional.
+[08:19] And I found that if I was up against someone else who maybe had a better
+[08:22] looking digital proposal and mine looked like chicken scratch in the back of a
+[08:26] napkin, um, I was at a disadvantage.
+[08:29] I, you know, keeping track of my jobs, like file cabinets, sticky notes, a
+[08:34] whiteboard in the office, it was just, it was so hard for me to do my job
+[08:39] efficiently, um, when everything was scattered work, workflows, you know,
+[08:45] offline, um, so I, I really did.
+[08:49] I lived it.
+[08:51] Um, so I think that those are like, those are the top, those are the top three
+[08:55] things that I saw, um, in my experience.
+[08:59] So, you know, I think the question that we get quite often was obviously
+[09:03] measurements came first, right?
+[09:05] You know, Rufr built measurements and kind of staked our claim and as a
+[09:09] measurement platform there for, for awhile.
+[09:11] Um, you know, was, was that the, was that the goal or was the goal always,
+[09:17] what was the end goal?
+[09:18] Like, what was the, the opportunity was the opportunity from the beginning was
+[09:22] the goal to build this end to end software that the industry hadn't seen.
+[09:27] Cause I think a lot of people look at Rufr and say, Oh, they're a measurement
+[09:31] software that's all an opportunity to grow a little bit.
+[09:33] And now they're, now they're evolving into this CRM as opposed to the fact
+[09:37] that, you know, maybe that was the, you know, that was the goal from the very
+[09:41] beginning, kind of like the North star for us.
+[09:44] It definitely the end to end operating system, you know, an all in one
+[09:48] platform for Rufr was definitely always the goal.
+[09:52] But, um, me starting not a ton of resources, also zero background of
+[09:57] building a technology company.
+[09:58] Like I'm a roofing contractor.
+[10:00] Um, my goal was always basically build a software they get from lead to,
+[10:05] you know, final payment review, um, and everything in between.
+[10:08] And so I thought, well, why don't I start at the bottom, take the bottom
+[10:12] up approach and start with leads.
+[10:14] So Rufr actually started as a marketplace, think like an Uber for roofing,
+[10:18] connecting homeowners to roofing contractors.
+[10:21] And we did that through satellite aerial imagery and giving homeowners
+[10:25] ballpark roofing estimates in seconds, um, based off of Rufr's pricing per
+[10:30] square in that market, and we would connect them with roofers.
+[10:33] And so we started with that.
+[10:36] It was going well, but it's, we, as we started to scale, we realized
+[10:40] we didn't have enough supply.
+[10:42] We didn't have enough roofers on the supply side to meet the demand of the homeowner.
+[10:48] And so we thought, well, what can we offer to roofing contractors that had
+[10:53] a ton of value to their business, you know, for as low cost as possible.
+[10:58] And immediately I was like, well, why don't we offer measurement tool,
+[11:01] a DIY measurement tool.
+[11:03] And so we essentially gave this DIY tool away for near free and roofers
+[11:09] were coming to us saying kind of confused to the point where like, hold on
+[11:12] a second, why are you giving this away for so cheap?
+[11:16] Like this tool is saving me.
+[11:17] Like I spent thousands of dollars on your competitors with this tool.
+[11:22] Like what's the catch?
+[11:24] And really it was let's give away this tool, give the ton of value to the roofers
+[11:30] and then see if they're interested in joining the marketplace to get leads.
+[11:34] What happened was we instantly found product market fit with that measurement tool.
+[11:38] And it just, it skyrocketed and the, I think COVID kind of happened.
+[11:44] And we thought to ourselves like, look, where, where do we want to invest
+[11:47] all of our time and resources too?
+[11:50] Um, and it really was starting to build out that, you know, end to end
+[11:53] platform for the roofing contractors.
+[11:56] And so what we decided to do is actually sunset the marketplace, now, at least
+[12:00] for now and double down all of our eggs into the building, the platform for
+[12:05] roofers to help them manage their entire business.
+[12:07] So that's how, that's how it kind of started.
+[12:11] And we started, we, I guess one would could say that, oh, you
+[12:16] should have started with the CRM.
+[12:17] But measurements was, you know, the easy product to build.
+[12:20] I shouldn't say easy, but it seemed like the right thing to do to get
+[12:23] roofers onto the marketplace.
+[12:25] And it became very clear very quickly that we needed to build out the
+[12:30] foundational piece of the software, which is, you know, the CRM and then
+[12:34] continue to build out the tools that are attached to that.
+[12:37] So, you know, the measurements, proposals, material ordering, payments and financing,
+[12:42] um, invoicing, QuickBooks integration, scheduling, so on and so on.
+[12:46] Um, so now that we've built out the CRM and you've seen how fast we've built
+[12:50] this, you know, the additional tools this year, we've now launched the CRM.
+[12:54] Invoicing payments.
+[12:56] We've got a financing integration material ordering, um, and a ton of features
+[13:01] within those interesting thing about it is the approach, right?
+[13:06] The opportunity that I saw and you know, we all see now is, um, the, the
+[13:12] market is made up of a lot of point solutions.
+[13:15] And these point solutions integrate with each other to create an
+[13:18] operating system for a roofer.
+[13:20] So if I'm a roofing contractor, I got to sign up for a proposal software.
+[13:24] I got to sign up for a measurement software.
+[13:26] I got to sign up for a CRM.
+[13:27] I got to hope either they have an integration and they're consistently
+[13:31] updating that integration, or it's an integration through Zapier, which
+[13:34] obviously can get, this can get very clunky and you're still dealing with
+[13:38] five different support teams, five different credit card bills.
+[13:42] And the feedback that we got from the market was, I just want one system
+[13:46] that just manages my entire business.
+[13:47] And ultimately that is roofer school.
+[13:50] We want to be the end to end operating system for a roofer, a feature for
+[13:53] every single part of their workflow.
+[13:55] Ultimately, you know, one platform to manage their entire business.
+[14:00] Yeah.
+[14:00] I think the question, one of the questions that comes to mind is, you
+[14:03] know, building this does, is there a specific roofer, let's say not roofer
+[14:08] with an R with no E, but roofer in mind, right when we're building this
+[14:12] system, you know, cause I think what happens over time, at least what I've
+[14:16] seen in historically here with the CRMs is they build and then they build
+[14:20] and then they build and then they build.
+[14:21] And then, you know, their target audience essentially changes, you know?
+[14:25] And I think, you know, there's an opportunity here and it looks as
+[14:28] the roofer is building to potentially be a software that everyone can use,
+[14:33] you know, because of its ease of use.
+[14:36] It's easily adaptable to your business.
+[14:38] It's very flexible.
+[14:39] And so is that essentially a roofer's goal?
+[14:42] Because I think traditionally the smaller guy gets a bit left behind, right?
+[14:47] Like they get, they're obviously the easy way to get into the market.
+[14:51] I've seen so many softwares come into this market and cater to those guys
+[14:54] and then essentially build away from them.
+[14:57] And I feel like roofer is kind of taking a different approach and really more
+[15:01] or less building or catering to those, to that audience right out of their box.
+[15:05] Yeah.
+[15:06] So I mean, I hop on investor calls all the time.
+[15:09] And one of their, one of their questions in the first call is always, what's your ICP?
+[15:14] You know, your ideal customer profile.
+[15:16] And usually it's, oh, we're SMBs or we're mid market or, you know, we're,
+[15:21] we're enterprise focused and really for roofer, it's all of the above.
+[15:25] Um, that being said, the majority of the, of the roofing market is made up of the SMBs.
+[15:32] Um, I think the data says something around the lines of 70% of the a hundred thousand
+[15:38] or so roofing businesses have like six or seven employees or less.
+[15:43] And so we're heavily fragmented with these small to medium sized roofing businesses.
+[15:48] And so, you know, roofer has just naturally started servicing the SMBs, you know,
+[15:53] the smaller to medium sized businesses.
+[15:56] But that's not to say that we're also not focused on building out
+[15:59] enterprise level functionality that one fit the current needs of those enterprise
+[16:04] type of roofing companies, which there aren't many, but two, also those SMBs
+[16:10] could take advantage of and help that and grow into the way we design the
+[16:14] software is really for, for everybody, regardless of the size of your business.
+[16:19] And in fact, we have some of, you know, the largest roofing companies in the
+[16:23] world using roofer and you know, we've got a bunch of, you know, Bob from Bob's
+[16:30] roofing, Bob's the, Bob's a roofer, you know, wife might be the accountant.
+[16:35] Um, you know, small family sized businesses and we have a ton of those as well.
+[16:39] So, um, there's really, it's really not one or the other.
+[16:43] Um, I personally, like I grew up in a small family business, so maybe I'm a
+[16:48] little biased and I'm often thinking about, you know, the smaller businesses
+[16:51] and I want to help them grow.
+[16:53] Right.
+[16:53] I don't want to leave them behind and build just, you know, features and software
+[16:57] for only the enterprise users and leave the rest behind, like I think we can do
+[17:01] both, but I got a soft spot for the SMBs.
+[17:05] Yeah.
+[17:06] I think, you know, what is the stat 95% of the roofing businesses go out of
+[17:10] business in the first two years, I think.
+[17:12] Right.
+[17:13] I think a lot, I've heard it.
+[17:14] Yeah.
+[17:14] It's something like that.
+[17:15] Right.
+[17:16] And it's, you know, and I think so much of that is, you know, lack of
+[17:19] support a bit, right?
+[17:21] I think that they just don't, there's a, there's not a lot of understanding there
+[17:25] of what it takes to run a business sometimes.
+[17:27] And, you know, just not having a support team or community around them that
+[17:33] can help them stay alive.
+[17:34] And I think River's doing a really good job of not only building a piece of
+[17:37] software, but also becoming that, you know, support group for those, those
+[17:42] smaller businesses and, and helping them, you know, not only find a solution
+[17:46] that works for them, but also, you know, helping to set that solution
+[17:49] up and get it going.
+[17:50] I mean, the team is pretty stout on the support side to help, you know, guide
+[17:55] them through the process and get them going.
+[17:57] And, you know, I think that that's one of the things that I think, and I'll
+[18:01] let you speak a little bit to how you guys have set the organization up.
+[18:05] You know, and I think that one of the things I consistently see about
+[18:09] roofer that makes us stand out from the crowd is the customer support
+[18:14] piece, right, is the people of roofer.
+[18:16] Like you'll often see like, yes, roofer has a great product, but
+[18:21] ultimately it's the people as the reason why I'm switching to roofer.
+[18:24] So, you know, what have you guys done to kind of keep that as like top of
+[18:30] mind and keep that as like the priority as roofer has grown considerably
+[18:34] over the last year or two?
+[18:36] Just to make sure I understand your question.
+[18:38] Um, keep customers top of mind.
+[18:41] And keep the customer support, the actual like support that we have and kind
+[18:45] of this community of the staff helping, you know, feel that roofer, I
+[18:50] think has, has really kind of leaned heavy on and is really a stake that's
+[18:54] got a name on in the industry.
+[18:56] Yeah.
+[18:57] I mean, I think there's a lot of, a lot of companies see customer
+[19:01] support as a cost center.
+[19:03] That is the absolute opposite about how I feel about customer
+[19:06] service and customer support.
+[19:07] Our customer support team is at the forefront of our customer experience.
+[19:11] And, you know, I said, I say to everyone, you hear this all the
+[19:14] times, sorry, I'm preaching the choir right now and maybe sound
+[19:17] like a broken record, but, you know, we want an end to end, a world-class
+[19:21] customer experience for our users.
+[19:24] Apps end to end from the second that they interact with the website to
+[19:28] using our software, you know, if something goes wrong, you know, we
+[19:32] always give a world-class experience.
+[19:34] So we've invested heavily, um, in customer support, you know, customer
+[19:40] success, um, you know, community.
+[19:43] We want to make sure that we are there truly to help our users.
+[19:46] Um, you know, I think in part it stems from the top, like I truly, truly
+[19:52] care about our customers and, you know, you'll see me in, in the, in the
+[19:57] Facebook groups, commenting, you know, offering support.
+[20:02] Um, you know, my wife gets mad at me sometimes it'll be like nine
+[20:05] o'clock at night and I'm like answering a support request over Facebook.
+[20:08] She's like, you need to stop.
+[20:10] But I just, I care so much.
+[20:12] So, um, you know, we've invested heavily into it.
+[20:15] And honestly, it's driven a lot of our growth.
+[20:18] You know, I, I don't have to spend a ton of money on Google ads or Facebook
+[20:24] ads to try to get new customers when our current customers are raving about
+[20:29] our customer support and, you know, how good of an experience they've had.
+[20:33] You know, they're yelling off the rooftops, no pun intended, or they're
+[20:37] at the supply shop in the morning talking to other roofers.
+[20:39] And it's just driven a lot of this organic word of mouth momentum for roofer.
+[20:43] So it's, it's been one of the best business decisions that we've made and just
+[20:48] really continuing to double down on customer service and customer experience.
+[20:53] But it's also just kind of, you know, it's one of my core principles.
+[20:57] Like, you know, this is our customer, you know, they're, they're paying our bills.
+[21:00] We should give them the best experience possible.
+[21:03] Yeah.
+[21:04] And I think it kind of equates in my mind, you know, I think that ultimately
+[21:07] the product that we're building is to help the contractor give a world
+[21:11] class experience to their customer.
+[21:14] Right.
+[21:14] So it kind of just trickles down, right?
+[21:16] Like essentially we're giving the world class experience from both
+[21:19] a product and a service standpoint.
+[21:21] It's allowing them to then trickle that down to their customer base.
+[21:24] Which grows their business.
+[21:27] Exactly.
+[21:27] Which grows their business.
+[21:28] And then, you know, their business grows, their, you know, their roofer account grows.
+[21:35] So it's a,
+[21:37] kind of a win-win for everybody.
+[21:38] Exactly.
+[21:38] Yeah.
+[21:40] So with the addition of the CRM, what does it change at roofer?
+[21:43] Does it change anything in the focus of roofer or the long-term goal of roofer?
+[21:48] Or is it still the same vision and the same goals of the CRM?
+[21:51] Obviously, obviously we have said here that it was, you know, the
+[21:56] idea from the very beginning.
+[21:57] So what changes at roofer now that we're shifting gears a bit from this,
+[22:03] you know, measurement and proposal solution to this full blown platform?
+[22:08] Well, I think we've, it's actually made us even more focused now.
+[22:12] Is it like, even in the last three months, have you seen, I think we've been
+[22:14] signing up an average of three to four roofers a day on the CRM and it's
+[22:20] made us just even more focused on building out the CRM functionality.
+[22:25] And so we've actually separated our team.
+[22:28] We used to have a measurements engineering team and a proposals engineering team.
+[22:34] And we've now separated our teams into roughly six different pods called like
+[22:38] business units where we have hyper focus on every single one of our products.
+[22:43] So for example, we have two CRM teams now that are focused on the CRM and
+[22:48] they've got a product manager, a designer and a group of engineers that
+[22:51] are hyper focused on that and you know, same with proposals and measurements
+[22:55] and, you know, our new FinTech team.
+[22:57] So it's allowed us to like really just hyper focus and have no distraction.
+[23:03] No distractions from, you know, what should I prioritize first?
+[23:07] And that's part of why we've been able to build out all of these
+[23:10] features and products so quickly.
+[23:12] And we hear from roofing contractors all the time, like, man, like how
+[23:16] are you guys building this so fast?
+[23:18] Like I asked you to build something and then next month it's there.
+[23:22] Um, and I think that might've been part of the worry when, when roofers
+[23:25] saw, oh, we're launching a CRM.
+[23:27] It's like, well, what's going to happen with the instant estimator and
+[23:29] the measurement software and the proposals.
+[23:31] But, um, back to raising venture capital, this is a, put us into a position
+[23:37] where we can invest heavily in these products.
+[23:39] And so we grew our engineering and product team to, I think, gosh, we
+[23:42] were like 15 or so about a year and a half ago and I think now we're close to 60.
+[23:47] Um, you know, so we're grateful to be in that position, but we've just
+[23:50] invested really heavily in all of these products and are going to continue to.
+[23:53] So there's really, you said, how does it change things?
+[23:57] It doesn't really change things other than making us hyper focused on
+[24:00] building out this end to end operating system for roofer.
+[24:04] Yeah, it's interesting.
+[24:05] And I liked the hyper focused thing because I think one of the things
+[24:08] that roofer has done that the other CRMs necessarily didn't do was
+[24:13] focus specifically on roofing.
+[24:16] Right.
+[24:16] I think that so many times the other CRMs become, you know, home
+[24:20] improvement CRMs, or they become this more general CRM and you know, like.
+[24:26] If I had a dollar for every time I hopped on an investor call and they
+[24:30] say, oh, so when are you going to open up pools or, you know, fences or
+[24:34] deck software software and it's, um, sorry, I cut you off.
+[24:40] No, no.
+[24:41] And I think it's, you know, I think it's funny that you say that because
+[24:44] that's, I think with every software that comes into this industry, that's
+[24:49] the first thing they look at is like, and I think it happens to the
+[24:51] roofing contractor, right?
+[24:52] Like you're a roofer.
+[24:54] Hey, I'm going to install roofs.
+[24:55] And then I go out there and they're like, Hey, can you look at my siding?
+[24:57] I think so.
+[24:58] I need some windows.
+[24:59] The next thing you know, you're practically a GC and it's kind of the same idea here
+[25:02] is like, okay, we're in roofing, but how does it equate to these other home
+[25:06] improvement spaces and could it work there?
+[25:10] And I think what roofer has really done to kind of stand out from the crowd
+[25:13] is just stay like kind of, you know, with blinders on focused on the roofing
+[25:18] industry.
+[25:19] Yeah.
+[25:19] I want to build the best roofing platform.
+[25:22] I don't a world-class roofing platform.
+[25:25] I don't want to build an okay, you know, platform that services, you know, home
+[25:32] improvements, home improvement in general, you know, 10 different verticals.
+[25:36] You know, that hyper focus on the roofing vertical will allow us to build
+[25:40] the best roofing platform.
+[25:42] Um, you know, sometimes there's other platforms that need to unlock Tam, like
+[25:47] the total available market and grow the business, but the roofing industry is
+[25:52] massive, so we can, we can build a massive category defining platform in
+[25:58] the roofing space.
+[25:59] And, um, there's just a ton of opportunities still to build a, build a
+[26:04] great platform and we'll get there faster and provide more value to our users, um,
+[26:10] to our roofers, if we stay hyper focused on roofing.
+[26:13] That being said, like you can use art.
+[26:15] We have a lot of roofers that will do roofing and also eaves gutters and,
+[26:21] you know, these, these other trades, but, you know, we don't do siding.
+[26:25] We say that front, like our software, like that starts with the measurements.
+[26:29] Like we don't, we don't do siding measurements.
+[26:30] I see some roofers in there, like getting clever and trying to do siding
+[26:34] measurements, you know, with the picture uploads, but yeah, just, we've
+[26:37] remained hyper focused and that's the goal for the foreseeable future.
+[26:42] Yeah.
+[26:42] And I think it speaks to the way the product is being developed, right?
+[26:47] Because it's by being hyper focused, we're able to build very specifically
+[26:51] and, and not have to build these wide ranging general tools.
+[26:55] You know, we can, we can build very specific roofing tools.
+[26:58] And I think that that's been beneficial for the roofer.
+[27:01] Um, you know, I want to speak a little bit to the fact of like how
+[27:05] roofer utilizes feedback, you know, cause we were talking about how, like,
+[27:09] I just saw a comment the other day by a roofer that said, it seems like
+[27:12] every other week roofers putting out a new feature, right?
+[27:15] And so roofer is definitely producing features at a very high rate of speed.
+[27:21] Um, but these features are coming out and they're very usable features, right?
+[27:25] They're not just something we randomly picked out of a hat and just speak a
+[27:29] little bit to how much feedback or how much we utilize feedback here
+[27:35] at roofer to drive the product.
+[27:37] I mean, it's at the core of our product development roadmap.
+[27:41] Like our roadmap is literally driven by customer feedback.
+[27:44] Yes.
+[27:45] I'm a roofing contractor.
+[27:46] I think we have a total of there's like five or six of us or so at roofer and
+[27:51] we'll give our insights, but ultimately it's what do our users want?
+[27:54] What are our users saying?
+[27:55] How often is a feature coming up?
+[27:57] What is the impact of this feature?
+[27:59] And so we've, we use Slack for an internal communication tool
+[28:03] for everyone listening.
+[28:04] And we, we literally have a suggestions channel and this is the entire
+[28:09] company will go in there and anytime they get a feature request, we add this
+[28:13] in and we give commentary on it.
+[28:15] So you say, you know, Bob's roofing requested that they'd be able to send
+[28:20] a payment and split the cost of the, um, the credit card fees, for example.
+[28:25] And then we start, we, we log this in something called product board,
+[28:29] which organizes all of our feature requests.
+[28:31] So it is literally at the forefront of what we do.
+[28:35] Um, I'm not building the platform features because of, you know, what
+[28:40] Richie wants is definitely not the gaze.
+[28:42] It is literally what our users want.
+[28:45] What are they saying?
+[28:45] And, um, it's, it's been, it's been great.
+[28:50] I mean, we're, it's, it's hard to debate a feature coming out if a hundred
+[28:55] roofers requested it in the last month and said, this is crucial to my business.
+[28:59] It doesn't, at that point, it doesn't really matter what I think, or, you
+[29:03] know, it's, it's, I'm not saying that it doesn't matter, but it's obvious
+[29:09] to us, like what we need to build and what's going to bring most
+[29:13] impact to our customers.
+[29:15] Yeah.
+[29:16] I personally, I don't know that I've ever been around an organization that relies
+[29:20] or, or communicates so heavily with the users to figure out where we go next.
+[29:25] Right.
+[29:25] And I think that that's been a huge piece of our success.
+[29:28] And also, you know, in the fact of like, Hey, when we release a feature
+[29:33] that feature is usually pretty solid.
+[29:34] It's usable out of the gate.
+[29:35] It's not broken.
+[29:37] It doesn't need to be really tested much by the roofers.
+[29:40] I think, you know, it hits the ground running.
+[29:42] And a lot of that speaks to the fact that, you know, we spend a lot of time
+[29:45] on the front end, you know, talking to roofers and researching and, and
+[29:50] figuring out exactly how to build this and what it should look like.
+[29:52] And now it should function.
+[29:53] So yeah, I think that's, you know, it's, it's been huge.
+[29:57] I think it's driven, really driven the success of the product.
+[30:00] And I think, you know, one of the biggest knocks that I used to always
+[30:03] hear on the CRM is like, Oh, I've been on the CRM for five years.
+[30:07] And I've been making the same suggestion for the last three.
+[30:10] And it's still not on there.
+[30:12] Right.
+[30:12] So, and it gets frustrating as a user, you know, because there are specific
+[30:16] things that you want to see in your software.
+[30:18] And, you know, if you're constantly asking for the same thing and not seeing results,
+[30:23] you know, obviously you probably are going to start to look someplace else.
+[30:26] So, you know, I think that's a huge, a huge piece of our success and a, and a
+[30:31] huge attribute for contractors to look at when they are looking at software is how
+[30:36] receptive is your software company to suggestions that you're making and, you
+[30:40] know, the things that you want to see in the future from that.
+[30:44] So, and I guess that speaks to like the long-term goal, what, you know, obviously
+[30:48] the foundational CRM now is in place.
+[30:50] We've got this good proposal tool.
+[30:52] We've got the instant estimator and the measurements flowing, you know, like
+[30:56] you said, we're divided up into these teams so that the product
+[30:59] isn't lacking in any place.
+[31:02] You know, so many times you get these like mediocre versions of features
+[31:05] because you don't have the resources to continue to improve those features.
+[31:09] But long-term, what stuff there is roofer looking to do to really
+[31:13] tie this whole platform together.
+[31:17] I think about it as sum it up in one line, one roofing platform to
+[31:21] replace them all, except company cam.
+[31:24] We're not building company cam.
+[31:25] Love coming cam.
+[31:26] They've like absolutely nailed it.
+[31:28] We have an integration with them.
+[31:29] We love them so much.
+[31:31] Um, what up Mike?
+[31:32] Not.
+[31:33] So I think the end-to-end platform for roofer, you know, the pitch is, Hey, you
+[31:38] can manage your entire business through here from lead generation, marketing
+[31:42] hub, measurements, estimating proposals, your CRM, obviously payments,
+[31:48] invoicing, scheduling, uh, you name it.
+[31:52] We've got a solution for you to manage your entire business and your, your
+[31:56] workflows don't need to be across multiple different platforms.
+[32:01] Some of it offline, some of it online.
+[32:04] You know, ultimately we're the system of record and the operating
+[32:07] system for your business.
+[32:09] Um, and we want to take it a step further.
+[32:12] And we're already starting to do this now.
+[32:13] And I've been working very closely with, you know, myself and
+[32:16] yourself with the CRM team of we want roofer to be able to uncover
+[32:20] things that maybe you're not seeing.
+[32:21] Like uncover blockers, be the, the information hub and insights
+[32:29] that power decision-making.
+[32:32] Hey, just a heads up, this customer is, you know, as though this bill for,
+[32:37] you know, 60 plus days, or your AR aging is getting a little out of control.
+[32:42] Um, Hey, you should follow up with this customer.
+[32:45] Um, and so one of the new features we're actually building, as you know,
+[32:47] is the CRM home and it's really, it's all the things that are happening
+[32:53] in, in your business.
+[32:54] And we power that with some smart notifications to give you insights
+[32:59] that are going to power, you know, the decision you need to make in that
+[33:03] day that week and so on.
+[33:05] Yeah.
+[33:06] I mean, that's something that we talked about early on is essentially
+[33:08] building the first smart CRM, right?
+[33:11] The first CRM that's going to help guide your decisions, give you the
+[33:15] insights that maybe you're not seeing, or maybe if I'm a new roofer, like
+[33:19] we talked to, you know, there's a lot of SMBs using our product, you
+[33:22] know, maybe they don't even know specifically some of the things that
+[33:26] they should be looking at, you know, some of the traps or.
+[33:29] You know, falls that they could fall into.
+[33:31] And you know, so us having the knowledge that we have in the roofers that we
+[33:35] have helping us build this product, you know, through their feedback and
+[33:39] suggestions, I think gives us the ability to, to build in those insights.
+[33:43] And it's funny that you mentioned it, you know, I've met with the designer
+[33:46] this morning on staff that, and we talked about CRM home and we were
+[33:49] literally talking about some notifications around, you know, jobs that
+[33:55] were, let's say, you know, stalled out, you know, aging out or, or becoming
+[33:59] a concern, right?
+[34:00] And being able to notify you ahead of time and say, you know, hey, take
+[34:04] a look at this job, it hasn't moved or it hasn't been touched.
+[34:07] Like, you know, so just little things like that, I think will go a
+[34:09] long way to help, you know, especially with the, with a newer, smaller
+[34:13] business, you know, or someone looking to grow, you know, definitely
+[34:16] giving them some insight.
+[34:17] So what's on the horizon for this year for roofer, you know, I think you guys
+[34:21] have obviously roofer has built a ton of stuff here in the last, what
+[34:26] would say eight months, I guess we've been building a CRM, right?
+[34:29] Not even a year.
+[34:29] Well, I mean, I think the process, yeah, the process started probably
+[34:33] over a year ago, we started doing the product research and customer
+[34:36] research, um, but then we actually started building, yeah, I think
+[34:40] about a year ago now.
+[34:42] Yeah.
+[34:42] And so, you know, obviously it literally seems like just yesterday we
+[34:46] were, we saw the first designs of the CRM and yeah, crazy.
+[34:51] And so, so here we're entering, I guess, year two now of building the CRM, our
+[34:55] first real, I guess, second full year of building it.
+[34:59] And so what's on the horizon for this year?
+[35:00] Like, what are we adding to the, the CRM functionality that
+[35:03] contractors should look forward to?
+[35:05] We're adding a lot.
+[35:07] And so if we think, if we're speaking specifically to the CRM, um, I
+[35:13] mean, here's the thing that some, the word CRM, like some roofers might
+[35:17] just see their entire, their entire platform as the CRM.
+[35:21] Um, where we divide up our teams a little more specifically, but, you know, all
+[35:25] of the proposal features, for example, that are coming out this year, one would
+[35:28] say, let's go out as part of the CRM.
+[35:30] So some of the exciting things on the proposal side, um, we're building our
+[35:34] own basically document management system.
+[35:36] Um, almost like a, you know, a docu-sign, hello sign where you can create any type
+[35:42] of document, request signatures, you know, whether that's a contingency agreement
+[35:47] or a notice of completion, whatever, whatever that document is, the proposal
+[35:51] team is building that very excited about it.
+[35:54] Um, the features that have been requested the most and that are on the roadmap right
+[35:59] now for the CRM team is scheduling.
+[36:02] Um, that's been a massive one.
+[36:04] Job costing is another and a quick books integration.
+[36:07] So all three of those things are coming out in 2024, but by no
+[36:11] means is that an exhaustive list.
+[36:13] I think we could probably spend another hour to talking about all the
+[36:16] features that are coming out.
+[36:17] And we've got about almost 60 people working on this.
+[36:22] Yeah.
+[36:22] And I think it's what you've kind of glossed over there, but it's really
+[36:26] important to note is that the CRM, like as we talk about the CRM, you know,
+[36:31] it is just one piece of this offering, right?
+[36:34] Like it's just part of a much larger platform.
+[36:36] The CRM functionality obviously is at the heart of it now.
+[36:39] Isn't it going to be the foundational piece of roofer, but it's just part of our
+[36:44] platform and, and going back to what you said about the point solutions, you
+[36:47] know, so many of these other CRMs are just that they're a CRM.
+[36:52] Right.
+[36:52] And they're not offering all of these other tools that we have a measurement software.
+[36:57] Right.
+[36:57] Or it's an estimator, right?
+[36:59] Or are these types of things that are out of your realm?
+[37:01] Exactly.
+[37:02] Correct.
+[37:02] Yeah.
+[37:03] Yeah.
+[37:03] And I think that, you know, I think that's a really important thing to note
+[37:05] is that, you know, we talk about, Hey, roofer's becoming a CRM.
+[37:09] Right.
+[37:09] And I think, you know, from, you see it on Facebook and you hear contractors
+[37:12] say like, Oh, roofer's building a CRM.
+[37:15] Yes, we are.
+[37:16] But it's just one of the features in a larger set of features that are coming.
+[37:20] This, like you said, an operating system.
+[37:21] Exactly.
+[37:22] Yeah.
+[37:23] We're, we're, we're becoming an operating system.
+[37:26] Yeah.
+[37:26] And I think that's a big difference from what traditionally the, you know, the
+[37:30] industry has seen, so I think it's going to be a big change for, for roofers to
+[37:34] kind of understand that, Hey, there's a lot more to this than just a CRM.
+[37:38] Yeah, exactly.
+[37:39] You know, moving forward.
+[37:40] So what do you think is the biggest benefit to the actual roofer?
+[37:44] Like if I'm a roofing contractor and I'm looking at roofer in comparison to some
+[37:48] of the other things, you know, for me to, to jump on roofer and potentially start
+[37:53] to use roofer with the idea that I'm going to stay long-term, like what is
+[37:56] your hope for the roofer out there if he gets on roofer and uses the product?
+[38:03] Uh, well, I guess there's a lot of answers to this.
+[38:06] Um, one of my favorite quotes that we got from a contractor was, man, your
+[38:13] software is great, but I think the best part is this actually has saved me so
+[38:16] much time.
+[38:17] It's allowed me to spend more time with my family.
+[38:20] I kind of sat back.
+[38:21] It's like, damn, that that's everything.
+[38:25] I mean, in my opinion, at least.
+[38:28] Um, so, you know, I could give the stereotypical responses and, you know,
+[38:33] save time and money and so on, but like, what is, what is the result of that?
+[38:37] And hearing like, I can more time with my family, you know, I can actually, I
+[38:41] could shut off at five o'clock because, you know, I, it didn't take me 10 hours
+[38:45] to drive around and do three quotes.
+[38:47] Like I was able to bang out five or six today because it's all digital and
+[38:51] answer all my customer questions.
+[38:53] Um, so ultimately, you know, we want to save them time.
+[38:57] Not only do we want to save them money, we want to help them make more money.
+[39:01] I think sometimes in software, it's like, it's a convenience thing, right?
+[39:05] It's like, oh, this is worth it.
+[39:06] Cause like, it's going to, you know, potentially save me time or, you know,
+[39:09] it's convenient, but from what we've heard from our roofers, as you know,
+[39:14] is this is, this software is making me more money.
+[39:16] It's allowing me to grow.
+[39:18] I think that's continually my, you know, my favorite thing to hear from our users
+[39:22] and what we want to continue to do.
+[39:23] Let us build software that is going to help you not only streamline your
+[39:27] business, but grow your business.
+[39:29] Yeah, that's huge.
+[39:30] You know, because like we said, we're catering to this SMBs and that's
+[39:34] such a huge piece of the market.
+[39:36] And so many of these guys fall off from lack of support.
+[39:39] And now here's a product that is literally going to help them not only
+[39:43] be more organized, but essentially grow that business and potentially five
+[39:47] years from now being a much better place than they would have without it.
+[39:51] You know, and like, it goes back to the very beginning where you said,
+[39:53] would you rather close one job a day or three jobs a day?
+[39:56] Right.
+[39:56] And, and really do it in the same amount or even potentially less time
+[40:01] than it would have taken you to close the one job.
+[40:03] I remember talking, I've talked to contractors that said, I'm not saving
+[40:06] hours here, I'm saving days.
+[40:09] We know we have a contractor that we're both friends with Corey who said,
+[40:12] you know, technology has allowed him now to take Fridays off.
+[40:16] Like he doesn't work on Friday.
+[40:19] Right.
+[40:20] Because so, yeah, I mean, how can you beat that?
+[40:22] How can you argue with that?
+[40:23] So, yeah, I mean, look, I love my work, but like our lives should not be all about
+[40:28] work. I got two kids.
+[40:31] Like I wish that I had something like the roofer software back when I was,
+[40:36] when I was selling, I never ran my own roofing business.
+[40:39] Just to just to be clear, I was, you know, I was selling for a large roofing
+[40:42] company and installing for a family roofing business.
+[40:45] But it's funny, my my uncle, who I started with, is now one of our one of our users.
+[40:52] Owns a small, small company.
+[40:54] Well, I shouldn't say small necessarily, you know, they built a very successful
+[40:56] company, but he was, you know, he was one of our first users on the
+[41:01] marketplace. I still remember when I pitched him, sat him at the kitchen
+[41:03] table. He's like, this seems interesting.
+[41:05] I think I think you can make this work.
+[41:09] And now it's awesome to see them, you know, us helping their business with the
+[41:14] roofer software. Yeah, I love seeing their proposal.
+[41:18] Yeah, the proposal that they're using inside the system.
+[41:20] Definitely. They look. Yeah, they look amazing.
+[41:22] For sure. You know that that's probably a far removed from what they used to do.
+[41:26] Right. So. Oh, yeah.
+[41:28] I remember I used to see the proposals they were.
+[41:30] Well, at least there's where there's were digital.
+[41:32] Um, not, you know, like mine that were chicken scratch in the back of a napkin
+[41:37] sometimes, but yeah, it's definitely a big, big improvement.
+[41:41] We often hear from roofers that their customers signed on with them over
+[41:48] another roofer, just surely of how professional and beautiful the proposal
+[41:52] was, it made them feel like they took a lot more time.
+[41:55] And, you know, they're when you're choosing a roofer and it's not like
+[41:59] you're choosing. What's a good example?
+[42:03] Someone to repaint your driveway. We do that up in Canada.
+[42:06] I don't know if they do that in the US, but, you know, there's just
+[42:09] more to pay your fat and repaint your fence.
+[42:11] Right. Like a roof is protecting most people's biggest investment.
+[42:15] They're home. And so they want to feel that trust.
+[42:19] And what I love about our software is that it's it's empowering that trust.
+[42:24] It's giving the customer a way better customer experience.
+[42:27] And that's, you know, as a result, allowing the roofer to grow their business
+[42:31] and, you know, just make more money, save time and so on.
+[42:35] Yeah, I love the added professionalism that you get from using the product.
+[42:39] Right. And because that speaks to your credibility.
+[42:42] And like you said, from a customer standpoint, you know, that
+[42:45] professionalism could be because ultimately at the end of the day, I mean,
+[42:49] you can install a roof. I can install a roof.
+[42:51] We could do it exactly the same. You're going to buy the person.
+[42:53] Right. You're going to buy the trust and you're going to buy the credibility.
+[42:57] And so, you know, if you can have that advantage by using that tech, why not?
+[43:02] Right. Like, why not take advantage of it and give yourself a leg up on the
+[43:06] competition, especially in some of these tougher markets, you know.
+[43:09] So if you had to tell a contractor one thing about tech, you know,
+[43:14] I think, you know, obviously we see a lot of contractors.
+[43:17] We talked to a lot of contractors that are very tech savvy.
+[43:20] We talked to a lot of contractors that are just starting with tech.
+[43:24] And what would be like some words of advice that you would give to contractors?
+[43:27] Maybe that are just kind of coming in or just growing into a position
+[43:31] where they need to start using some more tech in their business.
+[43:35] So as the CEO of a technology company, maybe I might come across as a little bias.
+[43:41] But also as someone who has roofed since he was 12 and experienced
+[43:48] the expectations from homeowners over the years have completely changed.
+[43:53] They want a seamless digital experience, especially post COVID.
+[43:57] COVID kind of forced digitization in our industry.
+[44:00] We started to see some adoption of technology.
+[44:03] But now post COVID, it's during COVID, people didn't want you at their kitchen table.
+[44:07] It's like, dude, send me send me a proposal via email and I can like
+[44:12] e-sign it and you know, you've built my roof outside.
+[44:16] We're in a pandemic, but the
+[44:20] the consumers are really expecting this.
+[44:22] So I think my one piece of advice would be to adopt technology.
+[44:26] You know, you don't have to adopt the entire system at once, but
+[44:32] I think for me, it was the sales process.
+[44:36] You know, sales are king.
+[44:37] They're going to drive the drives revenue.
+[44:39] You know, it's going to pay the bills,
+[44:42] you know, a CRM to help you keep track of those customers.
+[44:46] You don't need to digitize absolutely everything.
+[44:48] If the whiteboard or an Excel sheet is working for your scheduling,
+[44:52] that's totally fine.
+[44:53] But my main piece of advice is start to adopt technology
+[44:57] because that's what the consumers are expecting.
+[44:59] If you can give them a world class experience and digitally
+[45:02] and at the same time save yourself some time and money
+[45:05] and just overall headache.
+[45:08] It's by far my biggest piece of advice.
+[45:12] Yeah, we used to joke that there will come a day
+[45:14] when you won't be able to be a dog walker without some type of tech
+[45:18] in your business, right?
+[45:19] And it's really the truth.
+[45:20] I mean, because it is the expectation now, right?
+[45:22] Like we don't expect to work with any type of service provider anymore.
+[45:27] That's not at least using some type of tech in their business to.
+[45:31] Yeah, that's the present proposal or, you know,
+[45:34] how they're communicating with me or whatever the case may be.
+[45:37] You know, we have this expectation now that tech is going to be involved
+[45:41] in the process.
+[45:41] And that's the key involved in the process.
+[45:44] I'm not saying that like you can't go and sell in person.
+[45:47] I mean, kitchen table selling works.
+[45:49] And there are a lot of you'll have still a lot of customers that say,
+[45:53] I want you to sit down with me.
+[45:55] Let's talk through this.
+[45:56] And you can build a digital proposal and still walk them through it in person.
+[46:00] You know, you can show, you know, how we get the measurements
+[46:04] and really wow, wow, the customer.
+[46:06] I think it's Eric Richardson, how he brings up the drone photo
+[46:09] and measures the roof in front of the customer.
+[46:11] He's genius.
+[46:12] Correct. Yeah.
+[46:13] So it's not to say that you can't still be in person
+[46:16] and everything has to be remote.
+[46:18] That's not not what I'm saying at all.
+[46:19] It's adopt the technology to improve your workflows,
+[46:25] you know, improve the customer experience, but it's not it's not binary.
+[46:30] It's not one or the other necessarily.
+[46:33] Yeah. And I think that's an important piece is that, you know,
+[46:35] you got to look at technology as a way to enhance the process, not exactly
+[46:40] replay the process. Right.
+[46:41] So, well, great.
+[46:44] I mean, this has been fantastic.
+[46:45] I think a lot of great information.
+[46:47] And we've talked a lot about the CRM and what roofer has going on.
+[46:50] You know, what final thoughts do you have, if any, you know, to just
+[46:53] for contractors out there that may be looking at roofer or, you know,
+[46:57] considering, you know, seeing where roofers got going on, you know,
+[47:00] obviously we have a lot going on and things are constantly changing.
+[47:04] And so I'm sure that, you know, there's a lot of interest in roofer right now.
+[47:08] I see it changing on Facebook almost daily.
+[47:10] You know, we went from being the person in the comments to now
+[47:13] being the part of the post, right?
+[47:16] So there's obviously a lot of interest generated.
+[47:19] And what kind of final thoughts do you have for contractors out there
+[47:22] that are potentially looking at us?
+[47:24] Yeah, I mean, look, take a look.
+[47:26] We will give you a free, obviously we'll give you a free demo.
+[47:31] Some contractors might not realize that the CRM is included in all of our plans
+[47:35] right now. So if you're already using roofer, these features are already
+[47:40] included in your plan at no extra cost.
+[47:43] Almost all almost all of them.
+[47:45] Now, if you're a free user, you have less features compared to, you know,
+[47:48] a premium user, but you're essentially already paying for it.
+[47:53] And we have an entire implementation team that will literally set you up for free.
+[47:58] They'll help you set up your catalog, show you the software,
+[48:03] you know, allow you to utilize it, hopefully right after that call.
+[48:07] So I would suggest take a look and, you know, spend 30 minutes with us
+[48:12] and hopefully it will make a difference in your business in 2024.
+[48:16] We're also very transparent with what we don't have yet.
+[48:19] You know, we don't have a QuickBooks integration.
+[48:21] We don't have job costing or scheduling, but these are all things that we're working on.
+[48:25] There's still a ton of value that we feel that we can give roofers with what is out today.
+[48:30] Yeah, absolutely. And I think anyone that has seen the comments on Facebook
+[48:35] knows the speed at which we're building features.
+[48:38] I always talk back to RoofCon, you know, we talked about features in September
+[48:44] that we debuted in the beginning of the first week of November in RoofCon.
+[48:48] I mean, literally less than a two-month span, we, you know, busted out some major features at that show.
+[48:55] And, you know, I think we're going to have some more to talk about at IRE coming up.
+[48:59] So, you know, definitely come by CS and like Richie said, you know,
+[49:04] let us let us give you a demo and see what you think and, you know,
+[49:07] go through what we've got and what we've got going on.
+[49:09] Because I think there's a lot going on this year and it's going to be a very,
+[49:12] very different product in a few months.
+[49:14] So even from what it is today.
+[49:16] So definitely.
+[49:17] Well, Richie, I really appreciate it.
+[49:19] Thanks for coming on.
+[49:19] I think this has been a great conversation and kind of just, you know,
+[49:24] enlighten everybody to, you know, the background of roofer and how we got to where we are
+[49:29] and what ultimately the vision is for roofer, I think is big for contractors
+[49:33] to have a good understanding of that.
+[49:34] So really appreciate you jumping on and kind of running through that with everybody.
+[49:38] Yeah, of course, man.
+[49:38] This is fun.
+[49:39] Maybe, maybe you'll let me be your co-hosts one time.
+[49:41] Yeah, absolutely.
+[49:43] And kick off Nick.
+[49:44] Yeah.
+[49:46] All right.
+[49:47] Nice chat.
+[49:48] I think we've only get, hey, I mean, we may have to do this again in a couple
+[49:51] of months because it'll be much more to the product than there is today.
+[49:55] So let's do it.
+[49:56] Definitely.
+[49:57] Sounds good.
+[49:58] All right, man.
+[49:58] All right.
+[49:58] Well, thank you for jumping on and thank you everybody for joining us on the
+[50:01] roofer report.
+[50:02] We will see you next time.
+[50:03] Take care.
+[50:04] Bye.
+[50:05] Hey everybody.
+[50:05] Thank you for listening.
+[50:06] Check us out next time on the roofer podcast, but until then be sure to like
+[50:11] us, subscribe to us and check out all our other episodes on YouTube and Spotify.

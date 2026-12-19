@@ -1,0 +1,492 @@
+[0:01] All right, it's that time. Welcome everyone to Roofer Builds. I'm Rajie Gerani, the chief product officer here
+[0:09] at Roofer. Whether you're brand new to Roofer or you've been here with us for years, we promise you'll leave today
+[0:16] with new information, new possibilities, tips, an understanding of future products, and ideas for how we can help you run your business better.
+[0:27] Let me introduce you guys to the team now. So today you will hear from our amazing team of product managers. These
+[0:36] are the folks who log on every day to build, rebuild and refine roofer features and workflows both big and
+[0:44] small. very proud of this team's hard work and passion for designing products that make sense and are rooted in
+[0:51] industry best practices and are based on the feedback that we collect from roofer users like you every single day.
+[1:00] So if you've been with Roofer for any amount of time, you might know our product philosophy. So we build fast.
+[1:08] We're always trying to improve and that iteration loop is key.
+[1:13] We build for roofers specifically. So we're not trying to build for, you know, home services as a whole. We're a purpose-built software for roofing
+[1:20] companies. And probably most importantly, we we listen to our users.
+[1:24] So we're always listening to feedback and trying to iterate as quick as we can on that feedback. Everything we do sort of builds on each other, builds on your
+[1:33] feedback, and interacts to create a full experience. You know, an example might be our proposal tool. It works well for
+[1:40] anyone, even on its own, but it's best when you use it in conjunction with our measurements, and then it leads to material orders, work orders, invoices, payments, they all flow nicely together.
+[1:51] If you just use a roofer for one or two specific purposes, and that's what's best for your business, that's great.
+[1:58] You know, your business best, but the time and energy we lose jumping between tools, that adds up. That's why we're proud to have built, you know, a full
+[2:06] platform that takes every step of the roofing workflow into account. And today, our team will show you what we
+[2:14] have from first touch all the way through final invoice. So, that's all for me. Thanks for your time and enjoy
+[2:21] the presentation. I will hand it off to Nate who's going to be our host for today.
+[2:29] Thanks so much, Rejie. I'm Nate. I lead the CRM product group here at Roofer and I'll be your host. I'm super excited to be here and have the full team showcase
+[2:37] everything they've been working on over the last year. I'm going to start with a couple housekeeping rules before we kick things off. We are recording this, so if you want to review it later with your teams, it'll be available on YouTube.
+[2:48] Please go ahead and put your comments or questions in the chat. The more the better. If myself during the presentation or whoever's presenting can't get to that question, we have team
+[2:57] members in the chat who are going to be responding as quickly as they can as we go. And anything we skip, we are going to do our best to answer at the end of the presentation. So, please put your
+[3:05] questions in the chat. We'll do our best to get to them. There's also a sick prize at the end of this webinar.
+[3:10] Something that I would be very excited to win. So, make sure you stick around for that. And now to kick things off, let's start with a poll.
+[3:19] Bit of a pulse check here. We want to know who's tuning in today and how you're using Roofer. If you love Roofer, we want to hear it. If you hate Roofer, we also find that information valuable.
+[3:29] or if you've never used us, please let us know. Yeah, looks like lots of measurements, users, instant estimator climbing up there as well. Proposals.
+[3:38] Let's move on to what we are going to see today. We're going to cover some brand new flashy stuff, but the stuff
+[3:46] that I am most pumped to cover are the many small quality of life improvements that we've been making throughout the platform. The rate at which we're doing
+[3:54] those things is getting faster and faster. So your feedback is built into the product quicker than it ever has been before and it's hard to stay up to date with everything that we're doing.
+[4:04] So today I'm excited to take stock of everything that we've built over the last quarter and this is just such a great opportunity to showcase that. So
+[4:11] let's kick things off by talking about lead qualification. Huge pain point for a lot of contractors. I'd love to introduce Jen and Rafy to showcase
+[4:19] roofer sites the instant estimator and AI receptionist. Hi everyone, I'm Jen and I'm thrilled to be here today to show you the latest from Roofer Sites.
+[4:28] If you came to our last builds event in April, this will be familiar to you, but we've really spent a lot of time developing and enhancing the product since then.
+[4:37] So, homeowners qualify you online before they ever call. We all know this. They want to know you're legit, professional,
+[4:45] and that they can trust you with one of their most important assets, their home.
+[4:49] But if you've ever maintained a website, you know it can be a full-time job. One of those big work and little payoff situations. Roofer site solves that for
+[4:57] you. And since we launched it earlier this year is better and easier to use than ever.
+[5:04] Your site's built for where homeowners actually look, their phone. It loads fast. It looks great. And your call and estimate buttons sit right at the top.
+[5:13] And now we've got trust badges.
+[5:16] licensed, insured, bonded, years in business. Just flip a toggle and a badge shows up on your site right where homeowners decide whether to call you.
+[5:28] Getting started is easier now, too. You can buy roofer sites on your own and set it up with guided onboarding. Just a few questions about your business, your
+[5:36] services, and the areas you serve. No website yet? Well, they'll do one.
+[5:42] Already got a website? drop in a link and we'll bring your content over so you're not starting from scratch. Now, the trickiest part of any website is usually the domain and email settings.
+[5:54] Nobody got into Roofer to learn DNS, so we've got a specialized team for that.
+[5:58] They'll walk you through the changes or just do them for you. It's your choice.
+[6:07] Here's where it gets fun. Want something changed on your site? Just ask. Type in what you want in plain English and the
+[6:13] AI makes the change. And it's got guard rails so it won't make changes that could hurt your site or your brand. You
+[6:21] also don't have to remember to update it. AI looks at your market and your traffic and suggests updates for you.
+[6:27] Approve each one yourself or turn on autopilot and let it work while you're on a roof taking calls or running your business. Same goes for blogs. Every month, AI writes four posts for you.
+[6:39] approve them, ask for changes, or have them post automatically. That's fresh content every month without you writing a word.
+[6:48] So, the big question, is it working?
+[6:52] Your reports show how your site's doing in plain language and walk you through what the numbers mean. If you want more data, you can connect your Google Analytics and Google Search Console.
+[7:02] When a homeowner reaches out from your site, that lead shows up in Roofer automatically, and you get notified right away. No extra inbox to check, no
+[7:11] popping info between tools, so you can follow up fast while they're still thinking about you. And the best part of roofer sites, it's right in our CRM.
+[7:19] That means one less login and one less bill.
+[7:23] So, do you want even more leads from your site? You can add instant estimator in just a few clicks. That's exactly where we're headed next.
+[7:33] So, if you're not already using our instant estimator for lead capture or qualification, it's past time to set yours up, especially since we've
+[7:41] redesigned it to be more beautiful, more usable, and more customizable than ever before.
+[7:48] When I talk to contractors about leads, I hear one of two things. Either, "I'm not getting enough leads," or, "I'm getting leads, but too many are tire
+[7:57] kickers." The instant estimator solves for both because it's a dial. Ask less questions and get more leads plus a
+[8:04] little noise. Or you can ask more questions and get fewer but better qualified leads. You decide what's best.
+[8:12] I'm going to share my screen now for a live demo. Okay. So, let's say I'm a homeowner.
+[8:21] Leaky roof, zero patience. Let's check out the new design. So, here I am on a roofer site that has instant estimator.
+[8:29] First, the get started screen with your company's logo and color. Then, my address.
+[8:44] Well, that's my roof. So, let's confirm the slope as moderate. And in this case, it's a multiplestory building all on one screen.
+[8:53] And finally, my contact info.
+[9:06] That's it. Just a few steps. We looked at thousands of instant estimators, and the leaner ones won more jobs more
+[9:13] often. So, that's where every new estimator starts now. The homeowner sees their estimate and gets a copy by email.
+[9:21] you get notified and the lead is in the roofer CRM on your job board. Now notice here the price shows as a range which is
+[9:28] now on by default for newly created instant estimators. The low end is the calculated price and the high end is 15% above that. This leaves room for damage
+[9:37] not visible from satellite like rotted sheeting or chimney flashing that needs repair. Notice the price is rounded.
+[9:44] That's how you already sell, right? A ballpark first to see if it roughly fits their budget. Then you order a roofer measurements report for the exact
+[9:51] numbers. If the proposal comes in a bit higher, you've already set that expectation with a rough rounded price range.
+[9:58] You see this button right here? That's your call to action. You could have it as book an inspection, call us now,
+[10:05] schedule free consultation, whatever you want, link to wherever you want. So now over to your side. For a new instant
+[10:14] estimator, just add at least one material and its price. Set a contact down below and then mark as published and it's live.
+[10:23] So here's how to dial in your lead volume and quality over here on manage questions. Too much noise.
+[10:34] Too much noise. Maybe turn on questions like timeline or leaks and damages. If you want fewer, better qualified leads,
+[10:42] you could turn on questions like building type or maybe solar if you have that available.
+[10:47] So, there's also a new feature here. The phone number can now be optional.
+[10:53] Homeowners don't love giving out more contact info than necessary, so this could get you more leads by making it optional. Or keep it required if you
+[11:01] want a phone number every time. Don't worry, it's required by default. It's your call.
+[11:09] And here's where you can set that call to action and put a name on it down here. So, you'd add a link here and put your label. We have scheduled free
+[11:16] consultation. You can set the point of contact to be a team member or to be the company itself if you want more general inquiry. And you can also add an optional headline.
+[11:30] So, here's what most contractors skip.
+[11:32] An estimate nobody sees doesn't get leads. On roofer sites, it's easy to connect, but still you got to put that estimator link everywhere. business
+[11:41] cards, your truck, yard signs, door hangers, your email signature, your online ads. Anywhere a homeowner sees your name, they should be one tap from an instant estimator.
+[11:52] Now, not every lead finds you online.
+[11:55] Maybe you're on the phone, at a home show, or knocking doors after a storm.
+[11:59] You can use the instant estimator to help you in real time. Now, I recommend setting up a separate estimator just for this and bookmarking it. And you'll see
+[12:08] here that I have a lot more questions added to help me better qualify a lead in real time. So let's go to my instant
+[12:15] estimator and assume I'm talking to a potential client.
+[12:20] So this would be on my screen either my laptop, my tablet or my phone. First I could talk to them and get their address. So like, hey Kyle, can you give
+[12:28] me your address? He provides that and I can punch that in.
+[12:35] So, I'm already seeing the property really quickly, which is great. And I can see a lot about it here. From here, we could ask questions like, "Hey, that looks like a flat roof." Kyle will say,
+[12:43] "Yeah, and it looks like it's a bit taller." You can confirm that. Which is great. You could say, "Hey, Kyle, is this a residential project or is this
+[12:52] your commercial building?" He's like, "Oh, I live there. Oh, this is residential. What do you got on the roof there already?" He's going to say bought
+[12:59] a bit. So, when do you think you want to do this, Kyle? you know what? What's your timeline? He's like, "Well, I really want to get it done before the snow flies." You can also ask him if
+[13:08] he's interested in financing. Maybe maybe he's not sure. That's cool. That's good information. And you can also add any notes while you're talking to the customer.
+[13:17] When's it done before winter? Awesome.
+[13:22] So, from there, I'm still talking to Kyle. This is on my computer. I can ask Kyle, "Hey, man, is your phone number?" So, I can type that in and say, "Hey,
+[13:29] can you give me an email address?" Let's say he says no. Most people don't, but let's say he does. That's okay. You just put in your own email address and then
+[13:38] it'll go to you. But then the name still goes into roofer, ends up on the job board, and you can follow up with Kyle with giving him a call next week. So now
+[13:46] we've got this information for us. So we can talk to Kyle. We can see a quick gut check on the square feet and we can also have some different options here for
+[13:54] roofing. Last tip, are you running any online ads or using door hangers? If so, make a separate instant estimator for
+[14:02] each campaign. Every lead in roofer CRM shows which estimator it came from, so you'll know what's working. Business season's winding down, which makes this
+[14:11] the perfect time to set it up. So, when spring hits, your site isn't just looking good, it's capturing leads.
+[14:17] That's the latest for our instant estimator. Thanks everyone. And over to you, Rafi.
+[14:23] Hey everyone, my name is Rafie. I'm a principal product manager on the growth team. I'm here to talk about the AI receptionist add-on that we recently
+[14:31] launched at roofer. We've been hearing from roofers since time in memorial that you can't be in two places at once. You need to be on the job in front of you
+[14:40] running your business, but you also need to answer every call that comes in.
+[14:44] During peak seasons especially, your phones ring constantly and when you're on a roof, the call goes to voicemail.
+[14:50] 60 80% of your leads come through phone calls during spring and summer. And when you miss a call, more than half of them, maybe 60 70% don't even call you back.
+[14:59] They move on to the next grouper on the list. Every missed call is potential revenue walking out the door and you are losing jobs before you even get a chance to bid.
+[15:10] Now AI receptionist on the other hand answers every single call including the one at night, the ones on weekends and on holidays.
+[15:19] Now, when the AI receptionist answers the call, it captures the lead, asks the right questions about the roofing project and answers basic questions
+[15:28] about your business, like your hours, your service areas, and any other information that you want your customers, your homeowners to know or take away about your business. It also
+[15:37] filters spam and sends existing customers straight to you instead of engaging them with the AI. Let me show
+[15:44] you. Okay, I'm all set to make a phone call right now as a homeowner and have you see how the air receptionist responds to the call.
+[15:55] Hey there, thanks for calling Palmline Roofing, your roofing expert. This call is being recorded and by continuing you consent to the processing of your information. How can I help you today?
+[16:05] Hi, I'm looking to get an appointment on the calendar for my roof's replacement.
+[16:12] I can help you with that. Let me collect some information about your project. First, who am I speaking with today?
+[16:20] My name is Henry Smith.
+[16:24] Great, Henry. Nice to meet you. The number you're calling from, is that the best number to reach you? Yes.
+[16:32] Perfect. What's the address of the property?
+[16:34] It's 123 Main Street, Buffalo, New York, USA.
+[16:41] Let me verify that address.
+[16:45] I found a few mantas. The first address I pulled up is 123 Main Street, Buffalo, New York, USA. The second one is 123
+[16:53] Main Street, New York, USA. Which one is correct? It's the first one.
+[16:59] Let me verify that address just to confirm. That's 23 Main Street, Buffalo, New York, USA. Is that correct?
+[17:07] Yes.
+[17:12] I'd be happy to get an appointment on the calendar for you. What day or time works best? Anytime tomorrow.
+[17:20] Let me check availability for you. One moment.
+[17:25] I have tomorrow at 9:00 a.m., 10 a.m., or 11 a.m. available. Which works best for you? 11 a.m. Sounds good.
+[17:34] Great. Let me get that booked for you. All right.
+[17:43] Great. You're all set for Friday at 11:00 a.m. with Dale. And to send you a booking confirmation, what's a good email address for you?
+[17:50] That's okay. Don't worry about it.
+[17:54] No worries. You're all set. Booked for Friday at 11:00 a.m. with Dale. Would you like an instant estimate right now on this call while you're on the line?
+[18:03] Yes.
+[18:06] Is this a residential home or a commercial property? It's residential. What's your timeline for this project?
+[18:13] Are you looking to get it done right away in the next few months or just exploring options right away?
+[18:22] Do you know if your roof is flat, has a low slope, moderate slope, or is very steep?
+[18:27] Well, it's mostly moderate, but there's some steep parts.
+[18:32] Let me pull up your estimate now. This will just take a moment.
+[18:39] Based on what you've shared, your replacement estimate is $11,360 to $14,700.
+[18:46] That's a fairly wide range since I'm working with limited information. A team member will follow up to schedule an inspection and provide a more accurate quote based on your roof slope condition, and the materials you choose.
+[18:57] Do you have any other questions before I let you go? No. What are your operating hours?
+[19:02] Our operating hours are Monday through Friday, 9:00 a.m. to 5:00 p.m. Is there anything else I can help you with?
+[19:09] No, that's it. Thank you.
+[19:13] You're all set for your appointment with Dale on Friday at 11:00 a.m. Thank you for calling. Have a great day.
+[19:19] So, that was a conversation with the AI and now an appointment is on the calendar before you even had a chance to look at your phone. And this ensures
+[19:28] that the homeowner leaves the call with something tangible instead of just a promise to somebody who will call them back or just having left a voicemail.
+[19:36] Now, after this call is over, I'll show you what you get on the roofer platform.
+[19:41] Okay, so here is the AI receptionist on your roofer account. And as you can see here, all the calls that come in are recorded over here. And you can see this
+[19:50] is the call that we just made today, 123 Main Street, Henry Smith. And if you go in here, you will see that an appointment has been created. A job has
+[19:58] been created directly inside your roofer CRM. And you will also get the entire AI summary of the conversation that we just saw. An appointment was successfully
+[20:06] booked for Friday at 11:00 a.m. And there was an instant estimate requested on the call and details were provided.
+[20:12] And here is the estimate that was provided for the replacement. And inspection is required before a more accurate estimate can be given. And if
+[20:19] you click over here, you'll be taken to the job that was created specifically for this customer based on the AI conversation that was that just
+[20:28] happened. And over here, you can also see the same instant estimate that was given out during the conversation. And you can also see the AI receptionist AI
+[20:35] summary. And if you come back here, you'll also be able to inside AI receptionist, you'll also be able to look at the entire recording of the call
+[20:44] and you'll also be able to see the transcript of the whole conversation. So these are all the assets that you get after the call is complete.
+[20:54] Now the voice that you heard is something that is configurable. So you can go inside settings and you can change the voice according to the one
+[21:01] that you think will be most appealing to your demography, your customer base. And here you can also set up your instant
+[21:08] estimator. The same instant estimator that is going to be used on the call to give out the instant estimate. And you can also customize the greeting message
+[21:15] and the closing message that the AI will will speak when the call is answered and when the call is about to be ended. And here you can also share a follow-up
+[21:24] promise time that the AI will say out loud on the call that somebody will follow up you with you within X hours.
+[21:30] And if you do other work specializations, you can also mention them over here. So if the customer asks the AI, well, do you do X? Do you do Y,
+[21:38] do you do Z? The AI will be able to answer those questions authoritatively and accurately based on your input here.
+[21:44] Now coming to call handling, you can always assign a phone number and a person to whom the AI will take the call. If the caller requests to speak
+[21:53] with a real person or a representative or an agent or somebody by name, then the AI will stop play and it'll immediately transfer the phone call to
+[22:02] this person that you assigned to take all the calls. And if you want, you can also turn on appointmentuling, which I had done for this account. And you can
+[22:10] assign the people that you want to be able to take appointments. And when the caller asks for an appointment, it will look up the calendar of these people and
+[22:18] assign the first available slot to the appointment. We are also working on roundroin appointment booking that's coming soon. Uh right now we have first
+[22:26] available appointment bookings where the AI will scan every team member's calendar in real time and offer the earliest available slot. You can also
+[22:34] set the event defaults, which is what type of event do you want. You might have several different types of events that you book with your homeowners. So,
+[22:41] you can choose which one you want the AI receptionist to be able to book. And you can set the duration of the event and you can also set a minimum notice
+[22:48] required so that people don't call and say they want something within the next two hours. And if you have requirements that you need to travel or drive or
+[22:57] prepare for the next job, you can also block extra time after appointments. So the AI would respect that and will not put in any appointments back to back. So
+[23:06] that's a brief overview on the AI receptionist and just stop sharing my screen.
+[23:12] Yeah, another point to note is that the AI receptionist is available on all
+[23:18] plans on roofer and as an introductory launch offer, we are making it free till
+[23:25] the end of this year. So everybody on roofer will be able to use the air receptionist for free until the end of
+[23:32] 2026. Normally it is $99 per month for 200 minutes but in 2026 it's free till
+[23:40] the end of the year with no per minute pricing and even the add-on subscription price is is free for this year. So you
+[23:48] can use the asceptionist even beyond 200 minutes per month till the end of 2026. That's an introductory offer.
+[23:54] Super exciting. I think something I was reflecting on watching this is like three years ago I had to get my roof replaced. I always treat it as kind of a
+[24:01] an exercise in research when I was doing that. I called 10 roofers in my area.
+[24:06] Less than half got back to me. And this is just one of those cases where we can ensure you never miss a lead. It can be the middle of the night or whenever you're on the roof banging nails out.
+[24:16] This we make sure we're not going to miss leads. So super exciting. Thanks so much for that, Rafy. The next section we're going to cover is for owners and
+[24:24] managers. And just before we dive into that, I want to pull up a poll. How many folks here are on your team using
+[24:31] Roofer? Looks like lots of small teams and some bigger ones.
+[24:38] We're getting a ton of questions. I see that. I hope we've been able to answer them. I've been monitoring the chat a little bit. We've got team members in the chat doing their best to answer as
+[24:47] we go. Fear not. If we've missed anything, like I said, at the end we will do a Q&A to cover anything that we didn't manage to get to in detail here.
+[24:56] So, we've talked about leads qualification and now we're going to get into some of the more granular functions of our platform and show you what roofer
+[25:05] can achieve for you when you use it as an endto-end all-in-one solution instead of just thinking about it as a point solution. I saw at the start lots of people are here just using us for
+[25:12] measurements, but we'd love to demo for you what we can do as an endto-end platform. So, the next component of the platform, I'm super excited to review.
+[25:20] Users have been talking to us about this since we launched the CRM. It makes our platform so much more flexible, more robust, and there's quite a bit of
+[25:28] chatter going on about this feature in the chat. So, I'm excited to bring up Shruy, and she's going to review the work we've done on team permissions in Roofer.
+[25:37] Awesome. Thanks, Nate. So yeah, I have three topics or three features to review today and I'll go through them one by
+[25:44] one addressing the painoint and then we will see how it is solving. Okay, new
+[25:51] roles. Yeah, so most of you as as I've seen the poll are not using roofer alone, right? You've got your sales
+[25:58] reps, you have your office folks, production member, crew member all using it at the same point, right? And it
+[26:06] works best I believe is when everyone in in it together and each person is doing their part. So what you see here on the screen is when initially you used to
+[26:15] invite team member you only had t two I would say two possibilities manager or member but what used to happen that
+[26:23] didn't leave much of a room of difference of what your sales rep needs to do versus what your crew lead supposed to do right so you either spend
+[26:31] time adjusting or just give them more options or more access that they actually need and hope that it would
+[26:40] work. So what we did, we basically launched new roles and made them look
+[26:48] more like your team, right? So member and manager now it's called company admin and general staff and we have
+[26:55] added four new roles sales, production, office field. So basically each of these roles comes with some sort of sensible
+[27:03] or default permissions and that basically when you bring up a new team member you just need to match them to their closest role or and then they are
+[27:12] basically ready to go but still you can tweak the permissions if they don't fit the workflow that you are in right
+[27:20] moving to the next topic which is the custom roles. So I would say most of you would be fine with the new roles because
+[27:28] most of it would be covered. But a lot of you might have someone who doesn't fit into the six boxes that you see
+[27:36] here. Maybe it's one senior estimator who needs more granular permission than the sales rep, but probably they want to
+[27:44] see less than an admin. Maybe it's a canvaser, maybe it's a customer support or somebody else in your team, right?
+[27:52] who might do a split week into sales or production and what you were doing so far is basically trying to match them to
+[27:59] the closest role role and making sure that it works right. But with custom role, you can create your own role, set up a name, a description so that when
+[28:08] someone is looking at it later, they know why it was set up for. You can choose the access and see who is
+[28:15] assigned to and then yeah, you're good to go. But at some point if the needs change, you can always edit it, update
+[28:24] it without starting over. And if you don't need the custom role anymore, you can just delete it. And there's no
+[28:31] limitation on how many custom roles you can create. So go crazy. Create as many custom roles as you see fit for your need.
+[28:42] Last one. I'd say this last piece is something that every growing team I see like you some of you also responded in
+[28:49] the poll that you have six more team members. So I'd say it's basically when your team grows and someone moves on
+[28:56] leaves the team is basically you hit this roadblock. What happens is basically initially if somebody is
+[29:03] leaving you just have to shut off their access but you don't want the work that they were doing is sitting somewhere and
+[29:10] nobody's looking after them right in the past what that meant is basically going into each job that was assigned to them
+[29:18] and then cherry pick them and actually find people to look look at them. But with this new offboarding feature what
+[29:26] you can do over here as you see in the screen as soon as you remove somebody you have option to choose people it could be the team owner it could be just
+[29:35] the same person or similar person in the in the same role and then you can assign it to them and other thing that will
+[29:43] happen is basically you go to the activity log and you see that the all the work that was assigned to them is
+[29:50] transferred to the new owner and the new owner also gets the email so they know what's the expectation with to them now
+[29:58] going forward. So to wrap it all, we have shown you guys three features.
+[30:04] Pre-built RO, custom and offboarding. So pre-built roles are basically get you set up quickly. Custom roles I see at as
+[30:13] where people I would say don't fit the usual mold. And third is like offboarding where you want to make sure nothing gets dropped when someone
+[30:22] actually molds on. Right? So the right people, the right access from the first day to the last. Thanks everyone.
+[30:31] Thank you Shi. I was particularly excited to see this one go out because it's been a thorn in our side since day one since we launched a CRM. So much
+[30:39] more flexibility and confidence to ensure the right team members are seeing the right parts of the platform. So you aren't going to be exposing sensitive
+[30:47] data to somebody you shouldn't. Besides pricing, we're going to jump into proposals next. So besides pricing, what's the most important thing to include in a proposal? And I wanted to
+[30:56] highlight something just regarding the last section that Shi just covered there. It's important to note in and around team and permissions. Something
+[31:05] that differentiates us from competitors is that we offer unlimited seats. We we've seen some teams go from five
+[31:12] people to 60 70 80 team members over the course of their growth on Roofer. And we are so excited to see that. That's amazing. That's the best case scenario.
+[31:21] Competitive tools will charge you per seat. So obviously your cost to get up to 70 team members is going to get insane. We don't do that. We don't
+[31:28] nickel and dime you for growing. Nothing makes us happier than seeing that happen. So just seeing the last few
+[31:36] answers come here. Lots of product info is important. Warranty info is important. Definitely we see that in lots of the proposals we see go out.
+[31:43] We've covered leads. We've covered team and permissions. Next, we're going to dive into the world of proposals to see what they've added there to make one of
+[31:51] our best tools even better. Over to you, Lane.
+[31:55] Hey, thanks, Nate. Super super excited to go over some of the changes that we've made to proposals over the past several months. Before we jump into the
+[32:04] demo, I just wanted to pull up a quick statistic that we found recently that I thought was personally very interesting
+[32:12] of all proposals sent to customers through Roofer in 2025. So, I know that this is a little bit dated now. 66% of those proposals resulted in one jobs.
+[32:23] We fully recognize that proposals or at least I view them as the lifeblood of your business. Without one proposals, your business is in a heap of trouble.
+[32:34] So, to compare that now, the industry average, as far as I can tell, is roughly 30%. That is a huge delta
+[32:42] between 66 and 30. And as we continue to build more and more features for this tool, our number one goal is to always
+[32:51] make sure that whatever we do, it's to lead to even higher close rate. So with that being said, I
+[32:59] also recognize that we have people on this call and far more than I thought we would that have never seen proposals.
+[33:05] It's exactly what it sounds like. It's a tool that's in document that's designed to help you win more business and it's a document that you can send to your
+[33:13] homeowners to get signed. We're going to show you some new features, but before I do that, I think I'd be doing us a
+[33:20] disservice if I didn't first do like just a quick demo of what proposals is so you can kind of get a feel for for
+[33:27] how that works. So, like I said before, this is a document that you send over to the homeowner so they can get signed and win you more business. It consists of
+[33:36] several different sections. You can see over here the sections that I have for my proposal. The first one that we're going to take a quick look at is the
+[33:43] cover itself. So, first and foremost, this is going to separate you from your competition because you're going to have a very professionallook document that is
+[33:51] accurate. And so what we're doing is we're pulling over for you customer information, your business information like your logo and your branding, and
+[34:00] also giving you the ability to choose what photo that you want to put on this cover section. So we're not going to dive too deep into each one of these,
+[34:07] but just as like a highle overview, that's what I want you to know about covers. The next section is the estimate section, and this is probably the most
+[34:15] important one. I'm not going to get too far into detail about what kind of stuff you can do with this, but you can see that mine is a line item estimate. So,
+[34:24] I'm very detailed on exactly what the estimate is. I've chosen to put the unit price on there. Probably wouldn't do that typically, but you can also see
+[34:32] over here that I have a good, better, best estimate, which allows you to give the homeowner the optionality of finding something that works within their budget
+[34:40] and accomplish whatever goal they have with the roof. The next section we'll look at real quick is the brochure or
+[34:47] PDF section. So, what I have here is I've uploaded my manufacturer brochure.
+[34:53] I saw in the last poll that you guys were very interested in giving product info. This allows you to add this as well to your proposal. And then the last
+[35:01] two sections that we have here is the photo section. I have an inspection page here where it allows me to annotate the photos and add little captions down here
+[35:10] at the bottom so I can highlight the things that I want the homeowner to see.
+[35:14] And then lastly is the text section. So this is essentially like a text document where I can put a lot of information in here. Mine is the terms and conditions.
+[35:23] This can be a warranty. But the main benefit of using something like this versus something like a Word doc or Google doc is the fact that I can pull
+[35:30] dynamically in information from both the the customer and the job itself in addition to things like customer
+[35:39] initials and customer signatures as well. So what this looks like when it gets sent over to the homeowner, which we now have the ability to do that via
+[35:47] email and text message, is this. So, when they click the link in their email or from the text message, this is what your homeowner is going to see. And you
+[35:55] can either walk them through this or you can send it directly to them. And once again, this is exactly what it's going
+[36:02] to look like for them. So, having that out of the way now, for those of you who don't know proposals, that's what it looks like. I'm now going to jump into
+[36:10] some of the changes that we've made. And it was extremely difficult for me just to pick a couple, but the two that we've talked about already
+[36:18] or I mentioned before is the measurements enhancements. So, one of the main benefits of proposals is that they connect directly to your
+[36:26] measurement report if you order it through roofer. What that means is it's actually pulling in the actual measurement data to help change your
+[36:35] quantities that's going to be necessary for each one of your line items. So I'm going to illustrate real quick how this is going to change for you. But
+[36:43] basically now when I come into my estimate option and I look at the quantity you can see that this is influenced by that measurement itself.
+[36:53] So we have the measurement divided by the coverage which gives me the quantity of the material that I need for this. And so right now you can see
+[37:01] that this is 2,000 square ft. I'm going to come out here and and change it real quick.
+[37:08] So, I'm going to go to edit. Going to come here and I'll do something kind of drastic to further illustrate the the change.
+[37:21] So, that's been updated. Now I come back into my estimate and now any single line item that's mapped to that specific
+[37:28] measurement, the pitched roof area will now change across all of my options across any upgrade that has a line item
+[37:36] mapped to that area. So it saves you tons and tons of manual work. And you can see that my quantity did change.
+[37:42] It's now 4,000 square feet divided by 32.8. So that's the that's the first big change. Now, with that, there was a lot
+[37:49] of other little small enhancements I think maybe some people missed. One of those was now with our DIY. So, if I
+[37:56] were to connect it back to my DIY, you'll see that I actually now have the ability to click this and it will pull
+[38:04] up in a new browser tab my full report itself. Previously, you would have to download it to your device again and
+[38:11] then pop it open. Now, you can see that that report without having to do that extra step. Additionally, if you're not
+[38:18] a roofer report user today, this would be zeroed out if this was not associated to a measurement report. These would all
+[38:26] be zeroed out. So, if you're still hand measuring roofs, if someone is supplying your report from somewhere somewhere else, you'd be able to come in here and
+[38:33] you'd have the same benefit as you would if you were ordering your reports from roofer itself.
+[38:39] Okay, so moving on to the next feature and then we will wrap things up. The last one is the ability to save a proposal as a template. So, we've had
+[38:48] the ability to create templates for proposals for a super long time. But what we didn't have was the ability to make modifications from within the
+[38:55] proposal itself and save that back either as a new template or change the original template that it came from. So, you can see here that this proposal
+[39:04] originally started from this template, this roofer builds-gaff template.
+[39:09] If I click save as template, it's going to ask me, do I want to create a a net new template, like a brand new template
+[39:17] that can be used for the future, or do I want to replace the one that it was originally created from? What I'm going to do is I'm actually going to create a new template. Let's say I made enough
+[39:25] changes. I want to keep the old one, but I also want a new one. I'm going to see what sections I want to bring over, and then I'm going to save that template.
+[39:34] So, as this is starting to load, what's happening in the background is it is quite literally creating another template that I can use for future work.
+[39:43] So, you can see that it saved here. I'm going to go back to my proposals. I'm going to go to the templates page. And you'll see now that in addition to all my other templates, I have this new one.
+[39:54] So, it's it's intended to help save you time on future work. So, I'm going to stop sharing my screen here for a second.
+[40:04] and then we will go back into the presentation.
+[40:10] Okay, the last thing that I want to mention while I have you, the last roofer builds, we talked about change orders. We had a very very successful uh
+[40:19] beta that's been going for several months. We're proud to announce that it is now completely live for everyone.
+[40:26] Change orders is available to all of our users. We got really great feedback, not only bugs and things like that, but also some improvements to the actual feature
+[40:35] itself, and you can enjoy it. Now, back to you, Nate. Thanks, Lane. Yeah, amazing to see how far Proposals has
+[40:43] come. It's just getting better and better. I've got another quick poll for you here. We're going fast along into
+[40:50] production. So, if we think about the job life cycle a little bit, imagine you use the AI receptionist or the IE to bring in new leads. You sent out one of
+[40:59] those beautiful proposals Lane just showed us and won the job. Now you need to schedule the install. Let's talk about it. So, how do you typically communicate with your crew? Text.
+[41:10] Amazing. We hear that all the time through roofer. Also amazing. Obviously, lots of calls in persons, other software. So, Roman is going to come up
+[41:19] and show off some of the long awaited updates to work orders that make that communication easier and show off some
+[41:26] updates to jobs generally as well. Over to you, Roman.
+[41:30] Thanks, Nate. Hi, everyone. So, once the jobs won, we designed Rufer to keep everything moving forward for you almost
+[41:38] automatically so that you can focus on growing your businesses and supporting your crews to do their best work. At the
+[41:46] same time, we always want to give you enough configurability so Roofer is tailored to your needs. These updates
+[41:53] were made with your voice in mind to help achieve that.
+[41:58] So here's a problem every roofing businesses face communicating the job with a crew and a lot of CRM kind of
+[42:07] skipping over this step. We talked to lots of roofers and a lot of roofers we spoke to who aren't roofer users admitted that they managing
+[42:15] communication themselves with stacks and phone calls skipping a CRM entirely and we wanted to fix it naturally and like
+[42:23] actually really fix it. That way you'll still following the best practices and everything still stays recorded in one
+[42:30] place. A CRM you can trust and crew confirmation and Spanish translation helps solve that. First,
+[42:40] when you assign a work order to a crew, they need to accept it. In roofer, you can see when they viewed it and when
+[42:47] they accepted it. Now the ball is in the accord. No more sitting around wondering if the job is on their radar. If they
+[42:57] open it, but having accepted it, it's time to notch. Turn it on at the crew level and every time you assign that crew, they'll be asked to accept the
+[43:06] work order. If you need an exception, you can easily override that on a single work order level. Second, a lot of
+[43:13] roofers work with Spanish speaking crews but don't speak Spanish. Now, Roofer translates your work orders with the
+[43:20] click of a button. Again, it's easy and simple to set up. Turn it on at the crew level, and every work order you send that crew gets translated automatically.
+[43:31] Or you can pick up the option right before you send the work order.
+[43:34] Interesting fact, 20% of all work orders we have right now translated to Spanish.
+[43:40] And uh communication issues solved with that.
+[43:45] Okay, here's another one that solves a problem most roofers know too well. Ever worked on a new construction build or at
+[43:54] any address Google Maps doesn't recognize yet? So, you type in the address, the system or map sends you to the wrong spot and there is no way to fix it. Pretty frustrating experience.
+[44:05] In roofer, you can fix it. Just start to create job. Start type at the address.
+[44:10] Then switch to the map view with the right street or you can find right now right street or area and drop the pin
+[44:18] exactly where the job site is. You can also edit the address field however you need. So nothing locked. You're in control. And one more thing, job IDs.
+[44:29] Every new job now gets its own unique ID number assigned automatically and you
+[44:35] can make them your own. In job settings, you just need to scroll all the way down, click job ID, then add your
+[44:43] company name or any text you like, a date and a starting number. You can even pick up the separator. So a job ID could look like roofer dash the date- 1700.
+[44:55] And if you are coming from another system, just set the starting number to pick up right where your old numbering
+[45:02] left off. So now if you got the John Johnson job and the Jeff Jefferson job in the same neighborhood at the same time, it's easy to keep them straight.
+[45:11] Just refer to each one by its job number.
+[45:15] And last feature for me, bad weeks happens. a job get rescheduled or some details were wrong and now you
+[45:23] need to update 10 different jobs at once. That means clicking into the job card, scrolling, updating, clicking away
+[45:31] and then rinse and repeat 10 times. It's bad for your busy day. It's bad for your mental health and often leads to even
+[45:39] more data entry mistakes because you're rushing. So we introducing bulk job actions. In the job list view, you can
+[45:48] now select multiple jobs at once. Check, check, or just apply filters, select all of those jobs and change the workflow
+[45:56] stage, change the stage or job owner, add the senees, remove, add missing
+[46:02] tags. Easy time saved. Updates like that may seem small, but they add up every
+[46:10] single day and save you hours. We don't like wasting your time. That's why we build features like this. Back to you, Nate.
+[46:17] Thanks, Roman. Yeah, I was particularly excited to see the Spanish language translation go out. It was one of those little features and like we just got such overwhelming positive feedback
+[46:26] right away. So, yeah, just small quality of life improvement but meaningful impact.
+[46:32] Before we get to the Q&A and giveaways, stay tuned. Sha, Gabby, and Divia are going to come up and walk through some
+[46:41] new calendar and roofer payments features that we're super super proud of. As I said in the intro, everything that you see in this webinar and
+[46:49] everything that you see in Roofer is the result of conversations and research we have with users of the platform, everybody in the chat, everybody online here today. We talk to contractors every
+[46:58] single day. We love positive feedback, but negative is way better. If you're using Roofer and you give us feedback, we are going to do our best to build it
+[47:06] into the platform. Our goal is to build a tool that works for you. I see a lot of familiar names in the platform. I'm sure some of you have seen your feedback
+[47:14] that you've given us built into the product and it's something that we're really proud of. So, the next few features we're going to demo are examples of the result of that process.
+[47:22] Over to you, Chef. All right. Hey, everyone. Thanks, Nate.
+[47:27] Appreciate that. So you just saw Roman cover bulk job actions and I'm going to show you bulk calendar rescheduling
+[47:36] right alongside it. So the context here is say a storm hits and you need to reschedu two or three jobs two or three
+[47:44] days worth of jobs all at once because the storm is that long and from what I understand a lot of times instead of just rescheduling those events you want
+[47:53] to push back everything in your calendar by a couple of days. So, we built a feature that helps you bulk reschedule a
+[48:00] whole bunch of jobs across the board in just a couple of clicks. And I want to show you a live demo of it.
+[48:07] So, here is my screen. And at first glance, this calendar is kind of overwhelming to look at. And if you were
+[48:15] to reschedule everything here, it's tough. So, if you look at the right side of the screen here, you'll see that there's a new button called reschedule
+[48:23] events. If I click it, I get a twoweek view of all my events of all the filters
+[48:30] that I select. So in this case, my user is Jim McMahon and I have three crew selected, Avengers Spanish crew, an epic
+[48:38] crew, and the amazing crew. And I need to reschedu say events from Monday and Tuesday.
+[48:45] So if I were to do this, the first thing I want to do is I want to go to my filters. And these are the exact same filters as a real calendar. And for
+[48:54] these crews specifically, I only want to see their production events. So I'll click this filter. There you have it.
+[49:00] These are the filtered production events that I need to reschedule. Now it's manageable. Now it's easy to look at. So
+[49:07] if I want to reschedule them, I can click one event at a time or I can click a whole day at a time like this. And the
+[49:15] way that these rows work is that the Avengers Spanish crew here, they all their events appear only in their row.
+[49:22] And so if I want to move them to Tuesday, I see that there's nothing here. So I can just simply move it. For example, I would just go to this move by
+[49:29] field and I would click one or two on my keyboard. Here I need to move everything by two days because Monday and Tuesday
+[49:37] are storm days and I can't have any events those days. I move my events and the old dates get crossed out and they
+[49:45] become lighter and the new dates become flashing cards like this. And then I click this check mark.
+[49:51] So, you'll notice the red bars around my event cards. This indicates that there are now conflicts. An epic crew now has
+[49:59] two events at the same time on Wednesday. Same thing for Thursday.
+[50:03] That's okay because now as a production manager in this case, I can just see what these events are and I can decide, hm, maybe they should do this event on
+[50:12] Thursday instead. The same thing for Amazing Crew. And I can reschedule these another day. There you go. Do that again. And now I have these events to
+[50:21] carry forward. And instead of scheduling these for say Friday, if I wanted to, I could schedule these for Monday. So in
+[50:30] this case, I think it's easier just to reschedule to Friday. And I'm going to do that. So the benefit of this view here is that as you're thinking through
+[50:37] this reschedule process, you can truly just visualize when your teams are free and when these events can now take place. So and this last conflicted event, I'm going to move it by say five.
+[50:49] No, six days all the way here. So now I have no more conflicts and my teams are now ready to rock and roll. Monday and
+[50:56] Tuesday are storm days and you no no longer have any events. That's really it. So before I commit, I can undo if I
+[51:04] don't like any of these changes. I have a summary of all of the events that have been moved. So here are the events, the job addresses, where they start, where
+[51:14] they're ending, how many days they move by. this icon here, these double arrows, these show that these events have been
+[51:21] moved from an original position. And lastly, once I click finalize, only then are emails sent out to everyone on these
+[51:30] invite lists. So my crews, homeowners, and anyone else who's an inviteee on the event will get an an email, one single
+[51:38] email to cover every single change that has happened for their events.
+[51:43] I can choose a reason for why these events were rescheduled, such as weather, crew unavailable, equipment failure, material delay, or a dumpster
+[51:50] delay. This case, it's weather. Click confirm.
+[51:54] And there you go. All my events are moved. It's really that simple. So, please give this a shot and let me know.
+[52:02] But before I end my time, I have one more little feature to show everyone, and it's this tiny little notification bell on the top left. So finally we have
+[52:12] inapp notifications in roofer. So anytime anything changes in my system I can just directly see it on the tray
+[52:19] whether an invoice was viewed payment request completed it's all here. I can mark them as red and if I click into one
+[52:27] of these with a sub resource like a proposal it'll take me to that proposal so I can see what was signed.
+[52:35] That's everything I needed to show.
+[52:37] Please do leave your questions in chat and I'll do my best to answer them.
+[52:41] Hi everyone, I'm Gabby and to close out today's product feature showcase, I'd like to show you an exciting new feature that's been in the works for a while.
+[52:48] This feature is a big deal for roofer payments users and really anyone who's looking to streamline their payment collections overall.
+[52:55] One stat that I wanted to just call out.
+[52:57] So, in a homeowner survey that we conducted earlier this year, we found that three out of every four homeowners, prefer a roofer that offers online
+[53:04] payment so that they have the flexibility and security to pay with their preferred payment methods. Checks are going away. Most homeowners,
+[53:12] especially younger folks, want to be able to pay online and not worry about it. And it's important to let them do that because your ability to win the job
+[53:20] might actually depend on that. And so, that's what Roofer payments does.
+[53:24] invoices and payments built right into your CRM. And so the feature that I'm going to be showcasing today is payment schedules and a future deposits feature.
+[53:34] So, as Lane demonstrated earlier in the demo, roofer proposals make it really easy to communicate to your customers the scope of work for a given job, so
+[53:42] they know exactly what they're paying for. But it often leaves out the part that matters just as much, which is when they're paying. And we know that a lot
+[53:50] of roofers already cover payment terms and payment schedules and the fine print of their proposals, but fine print is honestly where clarity goes to hide. And
+[53:59] so by running your invoices through Roofer, you can build the schedule directly into the invoice itself. So your customers see exactly what they owe and more importantly when they owe it.
+[54:09] So just as an example, here's what a $45,000 roof might look like within Roofer. You can see here I have a 10% deposit that has already been paid. a
+[54:19] 30% on material delivery that is past due and an upcoming payment for remaining balance due at the end of the job. And so you can see and show your
+[54:28] customers the reason the due dates all from within your invoicing.
+[54:32] Then as soon as payment is provided, the payment schedule will automatically update. So now my material delivery payment is no longer past due. It's now
+[54:39] marked as paid and now my completion payment is also paid. Roofer payments is built directly
+[54:46] on top of this. So your customers can have complete flexibility and most importantly security of using their preferred payment method all within a single platform.
+[54:56] And I'm excited to announce a new beta today, deposits on proposals. With this, you can now request payments directly from your signed proposals, helping you
+[55:04] unblock your work faster and again empowering your business to accept payments the way modern homeowners expect. So, if you're interested in joining the beta yourself, click the
+[55:13] link on the screen now, submit the form, and we'll reach out to get you set up.
+[55:20] And I think that's it for the the endto- end demo of everything that Rover and team have been building.
+[55:26] Thanks so much, Gabby. Yeah, that was a huge amount of stuff, tons of features.
+[55:31] Thank you for all of your support and excellent questions. If you haven't asked your question yet, now's the time.
+[55:36] Drop them in the chat. Since we're nearly at the end, I wanted to mention our implementation team. They are amazing. If you're new to Roofer or
+[55:44] still getting set up, we have you covered. It's free. They will get you up and running and getting the most value out of Roofer as fast as you possibly
+[55:52] can. Visit roofer.com/implementation to get signed up for a session and get started for free. They are a huge team.
+[56:00] They're amazing. Please do that. Also, go check out our roofer unlocked Facebook group. It's a great place to
+[56:07] give us feedback similar to the chat you saw today. Lots of questions, concerns, answers from other people using roofer on how they take advantage of the
+[56:15] product. A lot of our community is there. It's a positive place generally, but more often it's realistic and just helpful and it's a great place to give
+[56:24] us specific product feedback. something that I am proud of as an employee is that our CEO Richie, who I think you guys have seen in the chat already. He's
+[56:32] often there answering questions, helping people out, and if it's not him doing it, somebody from our team will do it. The moment you've all been waiting for.
+[56:40] We're going to do a live spin draw to to see who the lucky winner of the new Blackstone griddle is going to be.
+[56:49] Stacy, congratulations. That's huge.
+[56:52] Really excited for you to win that. I would have liked to win that. But yeah, thank you so much. We're going to jump into the Q&A here. Now, I'm going to get
+[57:00] products people who you saw presenting today answering the questions. Is there a way to automate a client email after
+[57:07] material order has been sent? So, I'll answer that quickly. Yes, there is. If you're sitting in front of your computer now, I'll just describe it quickly.
+[57:15] Lefthand navigation, go to automations.
+[57:17] And in automations, you can build an automation which does exactly that. So you click the create at the top for
+[57:24] automations. There's a trigger that is material order status and you can select
+[57:30] changes to sent and then the trigger or the action rather for that will be to send an email. So you can do exactly as
+[57:37] you described go to automations create a custom automation that does exactly that. Second part of this question maybe I'll ask Lane to answer. Is there a way
+[57:45] to incorporate a change order into the original invoice? We actually have a recommendation. If your homeowner hasn't seen the invoice yet, just modify the
+[57:53] original invoice and you can include the change order to that. If they have seen it, the best practice that we're hearing from most of our customers is to create
+[58:01] a new invoice. So, you'd have two invoices as opposed to one, but there is a way to do that.
+[58:06] Okay, just chiming in, you can move payments in between invoices. So, if you do decide to go the route that Lane mentioned where you create a new invoice and you've already taken a deposit, you
+[58:15] can move a payment from invoice one to invoice 2 and then void the previous invoice just to keep everything super clean.
+[58:21] I think maybe this one is for you as well, Gabby.
+[58:23] Yeah. So, being able to revise material orders that were already sent would be great. Revisions are necessary at some point, whether to my quantity or the specs. At least in my opinion. This is
+[58:32] something that we'll have to take a look at. for many of our supplier integrations, they don't allow for revisions, which is why we don't currently, you know, enable that. So, I
+[58:40] guess I'd be curious, Edgar, if you are using any of our supplier integrations or you going through a manual material order route. But I'll definitely take a
+[58:48] note and see if that's something that we can work in the future and chat with our supplier partners as well.
+[58:53] Being able to edit our estimates after they have been sent would be great.
+[58:57] clients change their mind often and having to resend multiple emails can get their inbox overcrowded. So, it kind of
+[59:05] depends on where they're at in the process. If they have signed the document at that point, the best thing to do would be to create a change order
+[59:13] based off of that. If you get before that point and like you need to make changes to your proposal, you can cancel
+[59:19] the original signature and make modifications to the to the document.
+[59:24] But what we don't allow is there's a lock state. So between the time it's sent and between the time they sign, we don't give you the ability to change the
+[59:32] document at that point. We're doing that for document integrity. It's like you can't change a contract after it's signed. The same thing applies like you
+[59:41] have to cancel the signature request in order to have like that document integrity. To answer this one, yeah, in
+[59:48] short, yes, Shruy today demoed permissions. You can set a custom role to be like a crew, subcrew, remove a lot
+[59:57] of permissions if that's important to you, but you'd have to invite them to roofer and you don't you don't get charged an extra seat. No, like I said during the during the presentation, that's something that we're proud of.
+[1:00:07] That's something that differentiates us from competitors. The price you pay is regardless of the number of seats that you have on your team. So I think the best practice we're recommending right
+[1:00:15] now, strip the permissions down, invite them as a team member to roofer and yep, you can get them up and running without an additional charge.
+[1:00:26] I will answer this one as well. No, [clears throat] you can't right now.
+[1:00:29] We've gotten this feedback consistently over time. We It's on our radar. We are going to do it. We have prioritized it for early next year.
+[1:00:40] And so we'll get that out as quick as we can. Over to you, Rafie.
+[1:00:44] I'm going to say there's no straight answer to this. I think people are more open to talking to AI if it'll help them do what they are to do. That's what
+[1:00:53] we're seeing from research and from customer conversations that we've had ourselves as well. It also boils down to
+[1:01:01] the kind of demography that you and your business are serving. There are so many other factors that also come in and also
+[1:01:08] prior exposure to AI whether they use AI in their day-to-day lives or not whether they have spoken to other businesses interacted with other businesses that
+[1:01:17] use AI but with respect to the question itself previously where there was a lot of dislike for bots I think that a lot
+[1:01:26] of that has eased up especially because the bots have gotten better the voice selection and the tone the tenor the
+[1:01:33] cadence of the voice those things are now more malleable. You have more power to control those things. So again, it
+[1:01:41] boils down to whether or not it's being helpful, whether or not it's helping you do what you came here to do, people are more more than open to just quickly get it done with AI.
+[1:01:53] By virtue of the fact that all the calls that you route from your main phone line to the AI receptionist are handled by
+[1:02:00] default by the AI receptionist. Even scammers and cold calls are handled by the AI receptionist. So the AI itself is
+[1:02:08] pretty good at weeding out who is here for getting a roof replaced versus who's not. So if for example, if I'm trying to sell you something, it will tell me,
+[1:02:16] let's keep this conversation focused on your roofing needs. And then if I continue taking it in another direction, it'll say if you don't have any do you
+[1:02:25] have anything that's specific to roofing? If not, I'll not be able to help you. And if you keep pushing it, it'll say I'm going to disconnect the call. And it'll disconnect the call. And
+[1:02:32] you will be able to see this in the AI summary as well that this was a spammer, a robocall, a scammer, a cold call. What
+[1:02:39] our team is is currently working on is the ability for you to filter out these calls completely and never even have to look at them. Obviously, we will give
+[1:02:46] you the the control to mark something as spam that's not spam. If it was flagged wrongly, you can change it to mark as spam or if it was flagged wrongly, you can again change it to mark as not spam.
+[cut off here: this tool result is too long to check for sensitive data, so what follows is left out. Read a smaller part.

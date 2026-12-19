@@ -1,0 +1,377 @@
+(11) Richy Nelson — From working on roofs at 12 to leading Roofr. - YouTube
+[0:00] to this. All right, ladies and gentlemen, what's up? Welcome back once again. It's your favorite time of the week, and we all know that's Keeping it
+[0:08] Rio time. Today is an epic Keeping It Rio, folks. For this is episode number 250.
+[0:18] And when I did episode one like almost five years ago, I had no clue there would be a 250. My goal is 2500. So,
+[0:25] we're plugging along, getting there. And I'll do a quick overview because just needs to this is an epic event. So
+[0:34] episode one we did it was myself and a few of my buddies. We spent about 30 minutes BSing about our roofing company and we went on about our business.
+[0:43] 50 weeks later we hit episode 50 which is a major milestone. And in episode 50 of Keeping It Rio, we actually announced
+[0:51] our first ever monetary sponsor, which was Mike Code. And big shout out to Mike Code for being our first monetary
+[0:59] sponsor. I had a hot sauce sponsor prior to that. Um, but I was compensated in hot sauce, which was amazing as well.
+[1:06] I've still got like 30 cans of hot sauce uh in my closet to this day. But we did that. We go on to another epic
+[1:14] milestone, which was 100. Episode 100 featured Benny Fischer from Big Fish Roofing over in Pennsylvania somewhere.
+[1:23] 150. Becca Switzer graced us with her presence and we shared many fun stories of selling Cutco and throwing oil on people at White Castle. That was fun.
+[1:35] Episode 200, my partner Jason Shamway from Bradford Exteriors and Bradford Roofing Supply and also Rio Blanco
+[1:43] Roofing was my esteemed guest. And today, ladies and gentlemen, episode 250, I have gotten the one person that's
+[1:52] been on Mount Rushmore of my wish list for guests for four years. And it's taken up to four years in episode 250. I
+[2:00] had to prove that the show was going to be around for this man to take the time to be on it. And I couldn't be more happy because today we've got the CEO of
+[2:09] my favorite sponsor, which everyone knows is Roofer. I'm always talking about how great Roofer is. And now today, ladies and gentlemen, we're going
+[2:16] to find out all about the guy who made Roofer as great as it is. So, with all that, that's a a long winded way of
+[2:25] saying welcome to the show, Richie Nelson, CEO of Roofer. How's everything going today, my friend?
+[2:32] Dude, thank you for having me. I'm sorry it's taken so long, but uh I'm pumped to chat. And first, isn't it roof R?
+[2:41] I was told otherwise. Okay.
+[2:43] Now, this is one of those age old debates that I have with people at trade shows and events all the time, and I'm like, "No, it's not." And I think there was a uh what was it?
+[2:53] Rufus the other day was kind of pissed off that people are calling it roof rar.
+[2:56] So, that's the first question that we have getting right out of the gate.
+[2:59] We'll figure out everything else later, but the correct pronunciation of the company directly from the CEO is Rufar. No, I'm just [ __ ] with you.
+[3:11] It's roofer.
+[3:14] There you go. Oh, wait. Am I allowed to swear on you want? Ladies and gentlemen, it's still going to be the same badass program whether you call it roof r or roofer. But we love everything about it.
+[3:25] And I've been a user for seven years now of roofer. And it's the only program that we use at Rio Blanco. I love everything about it since the first time
+[3:33] I used it. Let's go back a little bit in time because seven years ago, Roofer was a brand new program that had just hit
+[3:40] the market and I saw it one day and I thought, you know what, that looks kind of cool. Had a subscription to another one and I just wanted to measure roofs
+[3:49] maybe a little bit easier than what I was doing and y'all fit the bill perfectly. So, we had the most amazing measurement tool in history, but it didn't start there.
+[3:58] Let's talk a little bit about the start, my man. Obviously, when you you build a software company the magnitude of what you have, people assume that you're
+[4:06] probably a tech nerd or something like that.
+[4:09] Far from however, I don't know that that's the case. Is it?
+[4:14] Oh, I'm far far from a tech nerd. I could kind of talk the talk and walk the walk now, but I mean, my engineers
+[4:22] watching this, if they are, will say, "No, you can't." Um, but no, I'm a roofing contractor by trade. So, for anyone out there who hasn't, you know,
+[4:30] heard my story, um, first time on a roof, I was 12 with my uncle who was top of my dad, who was top of my grandfather, full family of roofers. My
+[4:38] uncle, um, who is, everyone knows Nick, who is the co-host of the roofer podcast. Nick is my cousin. So, his dad
+[4:47] woke Nick and I up when we were 12 years old and said, "Wake up. You're working for the family business." By the afternoon, we were both on the job site.
+[4:54] We weren't allowed on the roof. So our moms were like, "You're not allowed on the roof until you're 16 years old." So we were only My mom doesn't sound like
+[5:02] that. I don't know why I did that impression. Mom, I love you. Um but uh so we were on the ground picking up garbage and then we were doing cap
+[5:09] cutting competitions to see who could cut the caps the fastest. Back in the day, we we didn't really use the full like, you know, like a gaff cap. It was
+[5:18] the old three tab shingles that you would cut. Yeah. Absolute dog.
+[5:24] Yeah. So, we would have cab cutting competitions. Anyway, so, uh, started when I was 12. Every summer from 12 till 24 on a roof, banging on shingles. Um, left the family business when I was 24.
+[5:34] Took a job with a big roofing company doing sales and project management. And it was then when I realized how broken and archaic the workflows were for
+[5:42] roofers to measure roofs, quote roofs, win business, collect payments, manage
+[5:49] jobs, communicate with customers. Um, and the company I was with, it was a great company. It was one of the biggest up in Canada. And a lot of it was pen
+[5:58] and paper proposals. I was running around measuring roofs with a tape measure. And I go back to my boss. I'm like, "Dude, like we can do this from
+[6:05] the sky. We can create digital proposals. Like our CRM doesn't need to be a whiteboard in the office." And um,
+[6:13] I started looking at software and I realized there was a bunch of point solutions that kind of did one of these things or one or two of these things.
+[6:19] And there was no one that actually did had this end toend operating system that powered an entire workflow for a roofing
+[6:26] contractor. And so um I quit my job. I sold my house and I dumped everything I
+[6:33] had into roofer. Now we started as a marketplace. I didn't have the funds to start a full endtoend operating system and I thought what's the like MVP here?
+[6:44] I want to control the lead flow as well.
+[6:46] So it was like end to end like give you leads and then software to manage the business, cheaper materials. That was my you know initial uh idea and so we
+[6:55] started as a marketplace. So a marketplace being like an Uber for roofing connect roofing contractors to homeowners and we didn't have it was
+[7:04] going well um and but we didn't have enough roofers to meet the demand of the homeowners. We had so many homeowners
+[7:12] coming through the system, we couldn't get enough roofers to join the platform and get leads from us. And so what we did was we launched, we thought, okay,
+[7:20] what can we launch fairly quickly and give it away for free or near free to roofers that they use every day, build
+[7:28] trust with those roofers, and then see if maybe they want to join the marketplace, the i.e. lead service um uh
+[7:36] after they've tried out measurements. So we launched the if you recall the DIY tool which you could draw it yourself and that started to take off and we were
+[7:44] getting a lot of roofers then interested in joining the lead service as is rated there in their dashboard. It said leads and then they were coming to us and
+[7:52] saying I remember I was getting messages I think maybe from you from some of the other roofers on Facebook like Richie I'll pay you 10 bucks if you just draw
+[7:59] this for us. And so we launched the roofer report service um to draw the roof reports for the roofers and it was
+[8:07] I think it was start it started at $10 and that exploded. We did more revenue I
+[8:14] think in the first I don't know six to nine months or so of launching that product than we did on the marketplace.
+[8:21] Um you know try to build that for years.
+[8:24] So, we had a bunch of technical debt that didn't really fit with the new tools, and we thought, you know what?
+[8:31] Let's sunset the marketplace. Let's eventually repackage that as our now instant estimator, but for now, let's
+[8:38] focus on building out this endtoend operating system for the roofing contractor. So, we launched the report service. Then, we launched Proposals.
+[8:46] And then, Proposals was launched, and roofers were roofers were coming in saying, "We love this tool. It's way better than all the other proposal software out there, but I need to
+[8:55] integrate with my CRM. I can't just have like an out just a single proposal software. So, we knew we were launching a CRM. We weren't about to do an
+[9:03] integration with uh you know the other CRM uh platforms in roofing.
+[9:09] There are no other CRM platforms under roofing. Come on.
+[9:12] Yeah. So, we were about to do an integration with them. So, we eventually launched the CRM and then from there we've, you know, it's the CRM and you
+[9:21] got measurements, proposals that turn into a contract, an invoice, a payment, a material order, and then everything in between. Job scheduling, customer
+[9:29] communications, automation, workflow management. Um, I'm probably forgetting a bunch of stuff, but it's an endto-end
+[9:36] operating system for a roofer. So, that's my long- winded story of saying kind of how we started and, you know, where we are today. Well, it's been
+[9:44] quite the journey and I remember those early days and I remember seeing that tool and thinking, all right, this is pretty good, never having any idea what
+[9:51] was going to come of it and to watch the development over the years and to see how things have continued to evolve and how it's grown and being a full-time user of the CRM and all the features.
+[10:02] what you just did there was amazing because I do a like a personal ad for roofer on every episode and I'll have people that have nothing to do with
+[10:11] roofing on and I'll be like you know Mary Lou have you heard of roofer and then I'll give her the whole thing and it's like it's your beginning it's it's uh you know from your first point of
+[10:19] contact with the homeowner all the way to the final payment and beyond everything inclusive for your roofing company. So I sound pretty good. The
+[10:26] CEO's got a similar pitch to me. I love that. Um I love it. Nice. So when when we started using roofer, it was the measurements
+[10:35] and everything was awesome. And I remember probably and I don't even know if you'll remember this or not. I hope you do cuz this was a pretty cool moment
+[10:41] for me. But I guess it was about maybe six years or so ago. You had reached out to me on social media on Facebook
+[10:50] Messenger and it was like, "Hey man, I appreciate what you what you put out there about our company and you're a, you know, a champion of our our service
+[10:59] and all this and we appreciate it." And you were getting ready to have some people look at potentially investing into the company at that point. And I
+[11:07] remember that you asked me if I would have any problem with talking to them just to tell them about my experiences.
+[11:13] And it's like, yeah, you know, that would be awesome. I'd be more than happy to. I remember this, of course.
+[11:17] I remember these guys calling me and I was telling them the whole thing about it. And it was like, you know, I think these guys are going to figure out something bigger. Like, I don't think it's just
+[11:24] going to be a measurement tool, but there's going to be so much more to it.
+[11:28] And I would like to hope at some point in my life that maybe one of the words I used there somehow may have helped along
+[11:35] with that process. And it was an honor for me to have, you know, you reach out and say, "Hey, man, we we value your input to the point where we would like
+[11:43] for you to speak to these people. We know you're not going to make us look bad." And hopefully that worked out. And it's been
+[11:50] amazing ever since. So, let's talk a little bit about this. You know, you start off with the the measuring tool, like you say. So, first I fully I I
+[11:59] vividly remember that and you know, thank you because I think at the time it might have been either I think it was Bullpen Capital um one of our investors.
+[12:10] It was Bullpen. Yep.
+[12:12] Yeah. So, they ended up investing. They invested millions of dollars. They've invested multiple times now. They're still on the board like you know, one of one of our great investors. And of
+[12:21] course, you were a big part of, you know, being able to make that happen.
+[12:24] When a when a VC is when a venture capitalist is doing an investment in uh let's say a software company, they want
+[12:31] to get the real feedback from the customers, you know. Um I'm honest and I can tell them how the customers feel
+[12:38] about us and what they say, but they just they want to hear it from from you guys. Like Chuck, what do you like? What do you I remember you were probably
+[12:46] asking you things like what do you don't like? What could they build next? like what are your challenges with the software and so you know even
+[12:53] constructive criticism criticism in those conversations is always super helpful because it likely you know how close we are to our customers.
+[13:01] Absolutely.
+[13:02] So when you guys are telling us oh I wish they would build invoicing and payments like yeah I've already communicated that to the investors that that's going to be in our road map and
+[13:10] so it all you know it all worked really well. So thank you man. Appreciate that. Yeah. No I wasn't even looking for that.
+[13:16] I just thought it was a cool story because that was, you know, the early early days and from that it goes from being a free lead service for which you basically threw everything on the line.
+[13:26] You sold your house, quit the job, said, "Dude, I'm doing this." And I know for a fact that that can be a daunting task and can be a little frightful at times
+[13:35] as well. Um, but as you start to see the thing succeeding a little bit, starting to get some momentum, more and more people are using it, the opportunity
+[13:43] comes to then start this expansion into what the ultimate vision is. Tell me a little bit about how you go from the
+[13:50] early initial stages into the, you know, now instead of just being a measurement tool, we're going to start adding other features along the way and ultimately
+[13:59] become what we are today, which is your full service all-inclusive CRM, ladies and gentlemen. And if you're not using RER, I've said it for 240 episodes. I
+[14:09] don't know what's wrong with you at this point. I know Richie will agree with me.
+[14:11] If you're not using Roer, something's wrong at this point. But what was that like for you as far as, you know,
+[14:18] finding the people? Because obviously it's hard enough to do a measuring tool and to get it out there, but then to move to the next phase as a guy that's
+[14:26] been roofing since he was 12 and doesn't have a lot of technical expertise. What does it look like for you as far as development, getting people on board
+[14:33] with the vision and actually going through and making that first phase happen?
+[14:39] Yeah. So, I have a co-founder, his name's Kevin, um Kevin Redmond. Uh so, it's funny how we actually met was my
+[14:47] wife went to high school with him. And so, um Kevin's been with us, he's the chief technology officer since the
+[14:54] beginning. Um he's still here as as the CTO.
+[14:58] and he really he grew and built the engineering orc. You know, he was the first developer. He hired our first
+[15:05] engineer, uh, Rick, who actually had his eight-year celebration, I think, yesterday. Been with us for eight years.
+[15:12] Yeah. Rick or boy Rick. Um, and so Kevin really built out the engineering side.
+[15:18] I'm, you know, the CEO and I'm overseeing, you know, Kevin reports to me technically, um, and I'm overseeing
+[15:25] the entire business, but really like it was built out by, you know, and led by Kevin and then we hired a great engineering uh, VP, his name is John.
+[15:34] And so, um, on on there's been a lot of great hires on top of those two, but,
+[15:41] um, a lot of what you see today is, um, really a result of us just talking
+[15:48] to our customers. Like, it doesn't matter what Richie wants or what Richie thinks that the customers want. It's what are our customers asking for every
+[15:57] single day. The the lighting went all weird on here. I don't know if it's just my maybe my lighting, but anyways. Um it
+[16:04] doesn't matter what Rishi wants like what are the customers asking for every single day. Um we we vividly track this um how often is someone asking for this?
+[16:14] What's the impact on their business? And we structure our roadmap based on what our customers want. And so um what you
+[16:22] see today was really just a product of us, you know, talking to our customers.
+[16:26] Um, and there's still a lot there's still a lot more to build, of course, but uh, it took a lot of hiring amazing
+[16:34] people. We've got a team now of 250 people uh, at Roofer. Um, about half of
+[16:41] the org is or so is R&D. I think we have over 100 people on engineering, product design. Um, and then, you know, we've got marketing, finance, sales, so on.
+[16:52] Um, but what you see today is really a product of all 250 of those people providing amazing customer service, talking to the customers, marketing the
+[17:01] product, selling the product, helping helping users wherever they can get onboarded. And it's been uh it's been a journey, man. It's been it's been a lot
+[17:10] of stressful nights. Say I've lost a lot of hair. I've gained some lbs. But uh you know, thank God I have a very
+[17:18] supportive wife. Um, and yeah, it's been it's been a lot of fun.
+[17:24] Yeah. And I love it because you're right, the team is what ultimately defines the success of the organization. And you put together an amazing team.
+[17:32] The thing that I really love is the culture that you guys have built. And I wanted to ask you this question specifically because I think it's
+[17:40] fascinating. The majority of your 250 employees are remote location, right?
+[17:46] You guys, all of them. Every person that works at roofer is working remote. Yeah.
+[17:51] So, let me ask you this. How do you develop such a strong culture with your team? Everybody is is
+[18:01] going above and beyond to do their very best to make sure that they represent the brand and the company to the best of their ability. I know it's kind of difficult when you've got a bunch of
+[18:09] people in in a room together, but when you've got them spread out literally all over the world, what kind of challenges do you guys face trying to keep that
+[18:17] culture? what it is. Is it a challenge or is it something that everybody just fully embraces and you know if you get a bad apple somewhere along the way they
+[18:24] kind of self-pol themselves and and get rid of that stuff.
+[18:30] Yeah. I mean so one it starts the buck starts with me. you know, I I've got to
+[18:36] set a great example and um it really comes down to so when we think about culture, it's not like I mean, we don't
+[18:44] have an office, but if we did, some people like, oh, ping pong tables in the office and beer on tap and good coffee and whatever. It's that's not it. It's
+[18:51] it's the values we all embody on a day-to-day basis. Um it's, you know, it's how we feel when we work together. It's how we communicate with each other.
+[18:59] It's, you know, it's the it's the values. So, um, when we go through our inter when you go through an interview process at Roofer, it's roughly six
+[19:05] interviews. It is not an easy, uh, company to get a job at. And when we're
+[19:13] interviewing all of these people, we're really trying to drill down on are they aligned? Like obviously they have you have to be smart, you have to have the
+[19:21] experience or, you know, ideally the experience we're looking for. Um, but do they embody the values that we all
+[19:29] embody? like are they uh are they resilient? Are they do they have positive discontent? Like is a high performance, you know, important to
+[19:37] them? Do they have um so we're looking and asking questions try to fish this out. So first it starts with the
+[19:44] interview and then um now you've got everyone that's joining we feel like are really embodied in you know into the
+[19:52] culture embodying the values and are you know part of that culture uh that we've created and then you live it every single day. You know it's not just
+[20:01] values on a website for us it's it stems from the top. So it stems from me and that goes down to our executive leadership and then the executive
+[20:07] leadership goes down to uh management and then to all of the individual contributors and everyone's just living
+[20:15] it. And so um you got to stay core to your values and you got to establish those values and make sure that you only bring on people that are aligned with
+[20:23] those. Now having a remote company is challenging for sure. Um, there are so many times where we're doing something
+[20:30] I'm like, I just wish I had the whole team in a room right now and I got a big whiteboard and we could brainstorm on this session. There's a lot of tools now
+[20:39] like whiteboarding tools like Miro where you can, you know, virtually brainstorm, but I mean, if you're like me, like that
+[20:46] in-person energy, it just it at times it just doesn't there's not a replacement for it. And so what we do at uh at
+[20:55] roofer is we try to meet up at least uh once a year. I mean sometimes it's twice
+[21:02] but um once a year we fly the entire company in um to a single location um and we try to uh sorry let me back up.
+[21:14] We meet once a year, single location.
+[21:18] Um, and uh, we all, uh, essentially work together for three days. Um, and we all
+[21:27] work together for three days. We do team building at night and that kind of bridges that like in-person connection.
+[21:34] We also try to do individual meetups on a local basis because, you know, roughly 250 people. Um, a lot of the company is in Canada and they're scattered across
+[21:42] all of the major cities. So, you know, there's like 20 or so people in Vancouver. We encourage them to meet up as much as they want or rent a
+[21:50] co-working space for the day. They all go meet up at a wei work. They work together. It could be it's not necessarily per department. It could be like an engineer, a marketer, a
+[21:59] salesperson. They all go and work together for a day. And then they go out at night, have some dinner, you know, do an activity or something. And so, we
+[22:07] really try to encourage that day-to-day um or sorry, that in-person um human connection. It is uh it's incredibly important um because we're 100% remote.
+[22:19] Yeah, I I think it's amazing to see that because honestly, you know, you wouldn't think that it would work as well as it does, but it's a uh it's it's an
+[22:28] endorsement to your leadership and to the company that you guys have built.
+[22:32] The people are are strong with it because they know, like you say, the the key to this is communication. And one thing I will say is this. I don't know
+[22:41] how many times I go onto my Facebook and I'll see a question about Roofer and the first thing that I'll see for an answer
+[22:48] is, "Hey, I'm the CEO at Roofer. Any questions I can answer?" And it's like, "You know what? That's the real guy.
+[22:54] He's really really looking." That is not a bot. People joke. They're like, "Is this an AI? Like, does Richie have a VA that's, you know, answering
+[23:03] all this?" Like, "No, this is me and it might be uh the reason for my ultimate divorce one day. My wife is always
+[23:11] asking me why I'm on my phone all the time. But no, in in all seriousness, like I am, that is me. Uh I actually had
+[23:18] a podcast recently with Pete and we were talking about this and um I I just it feels natural to me. It's like I'm It's
+[23:26] like I'm home in my own habitat. I'm talking to all the roofers. Like I I'm not your typical like Silicon Valley
+[23:33] Stanford grad tech founder. I'm a roofing contractor. And so I feel most extroverted and most energy and I just
+[23:42] feel the best when I'm talking to fellow roofers. Um, and so you'll see me commenting a lot of times, but then after I'm commenting I'm DMing that
+[23:49] person and I'm having a side conversation with them. And oftentimes I'll just pick up my phone and video call them on Messenger. I did this on
+[23:57] yesterday with a with a roofer and uh he picked up and he's like, "Oh, hey, hey, Richie. What's up? It's like
+[24:06] the CEO's calling me right now. I'm like I want Yeah. I want to like Hey, I want to like dive into this feedback. This is really good feedback. Do you mind if you can like share your screen?
+[24:14] And so um yeah, I mean I'm always in there. I love it. Uh it's probably a
+[24:22] little bit unhealthy to be honest. So, I'm like it's very uh I'll be in a meeting at work and if I'm not uh if I'm
+[24:28] on a Zoom and if I'm not like needed to be fully in the meeting, I'll just get distracted and you'll see me like commenting on Facebook.
+[24:36] So, I have to like rein it in sometimes.
+[24:39] But yeah, I know that's me and uh that's never going to change and and I think that's the most awesome part of the entire thing is, you know, I
+[24:46] I want to share a quick story real fast about something that just happened a couple weeks ago and this is a prime example. Um, I made a post on the roofer
+[24:56] private group and I was just asking if anybody had an issue with um material ordering. I was having a problem with
+[25:04] quantities. They weren't transferring over correctly from my CRM to my ABC supply when it was ordered. They kept calling me and saying, "Hey, you know,
+[25:12] you didn't order any shingles. You didn't order any drip edge." And everything was good. I made this little comment on there and sure as could be I
+[25:20] got a DM from the CEO of Roofer just a few minutes later and he said I was about to ask you to share your screen to show me what was going on but
+[25:29] okay I remember we we took care of it right and you said hey I'm going to let let me know about the order and I'll figure out what's
+[25:37] going on about two days later I got a phone call from the lady at ABC and she said hey you know what roofer called
+[25:44] there trying to figure out what's going on. Can you walk me through the problem?
+[25:47] yada yada. Found out there was some kind of a bug that happened when they switched over from the old to the new software that ABC did. She said, "Oh, I
+[25:56] found the problem right here. It's not a roofer issue at all." And I said, "Well, you know what?
+[26:01] I'm going to tell everybody that it was not a roofer issue because it wasn't a big deal, but the the fact of the matter is you reached out and
+[26:09] that problem was solved." And that was a pretty, you know, that was a pretty high level problem from what I could could gather.
+[26:15] And uh it was solved. I ordered two jobs this week and I didn't have anybody calling me saying that there were problems. So that problem was resolved
+[26:23] because the man was paying attention in the groups and he went above and beyond and took care of it himself. So it
+[26:30] doesn't uh you know, it speaks volumes to the kind of guy that you are and how serious you are about roofer and just taking care of the people and that's
+[26:38] what I love the most about it. So I um I get a lot of people that reach out to me because of the podcast and because I do,
+[26:46] you know, love to to tell people about the positive experiences that I have. A lot of people reach out to me and they ask me, you know, what are some of the
+[26:54] differences between roofer and what I'm currently using, which we've already basically decided there are no other CRM in the roofing world, but some of the
+[27:03] things that you would say separate roofer from some of the others in the space if someone was maybe a new company
+[27:10] looking to to start with a CRM, medium-siz company, maybe not happy with what they're doing, or even a larger scale company that's like, "Hey, you
+[27:19] know what? we we want to find something different. What are some of the things that separate roofer from the others in that space that would that would be
+[27:27] beneficial to people that you know are looking for something different?
+[27:32] Yeah. Um so I think it's there's there's a few components of it. The main value props that we have is one it's a single system to manage your entire business.
+[27:41] It doesn't you don't have to rely on multiple integrations like some of the other platforms like we're
+[27:48] I believe still the only CRM that has its own native measurement software. We don't rely we don't do any integrations
+[27:56] with others. So that creates a really tight integration from measurement to proposal and then proposal to uh invoice
+[28:03] to payment to material order all in one system. Um, obviously there's a lot more to the to the platform than that, but
+[28:11] it's it's an all-in-one platform. One customer service team, one bill, um, everything under one hood. You're not
+[28:19] relying on a bunch of clunky integrations. Um, really our only main integration is Company Cam. Um, you
+[28:27] know, for for photos, uh, and QuickBooks for accounting. Um so one end to end
+[28:35] operating system you know one platform to going to replace them all. Uh two, uh customer support. I mean, I will put our
+[28:43] customer support up against any other platform. And this isn't me just being biased. Like this is from the roofers.
+[28:50] Like it just it doesn't compare. And you see some of the other companies now kind of trying to like resemble our customer
+[28:58] support and the strategies and, you know, being very active in the groups and really quick turnaround times. Like I said to my customer support director a
+[29:05] few years ago, our SLAs's were like 24 hours. They said, "No, I want under 10 minutes." They're like, "It's like like 10 minutes to like get back to a
+[29:13] customer. We had thousands of tickets a month." It's like, "Yeah, okay." So, we're going to have to hire a ton of people. So, you know, support is a massive team now. Um, and you know, some
+[29:21] of my investors were like, "This is like this is a big like this is a big investment." It's like, "Yeah, but here's why I want to get back. I don't want to leave our customers hanging."
+[29:29] Um, if they want to talk to a human, they should be able to talk to a human.
+[29:32] It we shouldn't just deflect them to like a help article. We can like it's there if you want to just read something or watch a video, but if you want to talk to a human, you should be able to
+[29:40] talk to a human. That's the way that I am. Like I don't want to talk to a robot sometimes like like [ __ ] just connect me with a human. I want to have an honest
+[29:47] conversation. Um and then uh yeah, so I think that is the that's that's that's the big component.
+[29:58] Yeah, I love it and it it absolutely separates from from the pack in my opinion. I think that the fully custom
+[30:05] customization, the full customization that you have available to you through the proposals and such is so badass,
+[30:11] too. I tell people now, I think I've got the best proposals of anybody in the world. And I know there's probably a
+[30:19] bunch of people that think otherwise and think that theirs are the best, but I'm telling you, mine is the best. And it's because of all the stuff. They look great.
+[30:26] Yeah. and we just rebranded the company, so I'm I'm changing everything up and putting some new stuff in there, and it just fits. It's so perfect for what we
+[30:34] do. And I tell all my friends, you know, I had a guy that I uh ate lunch with the other day, and we were literally just going over it on my iPad because he was
+[30:43] curious and I said, "Man, you know, I don't I don't think there are any weaknesses at this point. There are still going to be features that are
+[30:50] going to be added as we continue to go and I still need to figure out how to get QuickBooks because it doesn't work on mine. I need to figure out how to do
+[30:58] that. But well, that's another beauty about the system is on top of the like the support you're a component of that is you have a full implementation team. Like we don't charge for implementation.
+[31:08] Um there's a lot of other platforms out there where they'll charge you an upfront fee for getting onboarded which um I mean I just don't I don't believe
+[31:17] in that. Um, and so we we have a full implementation team that will walk you through the entire process, set you up,
+[31:24] and it is all free. And then the last part to your question though, third, is we're extremely cost- effective. Um,
+[31:33] we're uh not necessarily the absolute cheapest on the market. You'll find other CRM systems out there, but we when
+[31:42] you think about, you know, bundling everything together under one platform, we are a fraction of the cost. you know,
+[31:49] you don't have to use an expensive measurement provider, an instant estimator, another instant estimator provider, a CRM, and then obviously
+[31:57] there's a lot of operational costs in the back end on your team and hours that you're going to spend like managing all of those complex workflows through
+[32:05] different uh softwares. So, it's really about streamlining everything under one hood under one roof, no pun
+[32:13] intended. um amazing customer support when you need it and ultimately saving you a lot of money and then hopefully
+[32:21] making you a lot of money too by streamlining those workflows for you.
+[32:25] There you go. And I can vouch for the entire thing. It works because I use it daily and it's made my life so much easier. We had some other programs that
+[32:33] we worked with prior to Roofer's existence and I tell people as someone you like yourself, I mean I've been in this industry 28 years. I was a truck
+[32:42] driver. I was in distribution. and I managed a supply company for a while.
+[32:46] I've sold roofs and now I own a roofing company. I've seen everything that you can possibly see as far as systems go,
+[32:54] internal systems, you know, whether you're going to write it down on a napkin or a paper towel depending on how important it is. And those kind of
+[33:01] things are a thing of the past. Now we're we're into the future. We're adopting it and everything's working great. I love the fact that you have 250
+[33:09] team members because this is episode 250 and that's a great number.
+[33:13] Yeah, it's a great number and we're we're we're growing together. So, the next question I have is okay, it's been a whirlwind decade. You've gotten, you
+[33:22] know, gone from being a roofer to starting this thing to getting it built up to becoming what it is now, which is premier software. I don't know how many
+[33:30] users and I don't know if you even know how many users there are, but I'm sure there's over 15,000 monthly. going to say, yeah, there's there's got to be thousands and
+[33:39] thousands at this point and I still feel like you're kind of just hitting your stride. I think that things are just starting to develop. So, the question is
+[33:48] the last 10 years has been a building, you know, point to get to where we are.
+[33:52] What's the future look like for you personally, for the team at Roofer, for Roofer in general? Is there, you know, a grand game plan at the end of the day
+[34:01] where, you know, Richie says, "Hey, when I'm 50, I'm out of here." Is it going to be one of those things that you just continue, you know, we're we're looking at Facebook 70 years from now and it's,
+[34:10] hey, I'm the CEO of Roofer. What can I help you with? Yeah. What's my future look like?
+[34:14] I'm uh I'm 37 and I still got a ton of gas. Uh I want to be the CEO for as long
+[34:24] as I can possibly think. Um I could not imagine not working at roofer. Uh I started this company. This is like my
+[34:32] baby. I don't have as plan B. I'm not like your typical Silicon Valley, you know, Stanford grad founder as I mentioned. It's if this doesn't work,
+[34:40] like I'm going I'm back up in Canada and I'm probably, you know, starting a roofing company. Um, and there's nothing
+[34:48] wrong with that, but uh I mean my dad might be a little stressed out, you know, seeing me back on a roof because he always get nervous that I'd fall
+[34:55] because I didn't wear a safety line ever.
+[34:58] Yeah, it hurts more the older we get, trust me.
+[35:00] Yeah. So, um, yeah, and again, there's nothing wrong with, you know, going back and building a roofing company, but I think what I really love about Roofer is
+[35:09] the impact that we've had on so many roofing contractors lives and companies.
+[35:14] I know it sounds cliche and I'm like, I'm not going to pretend like I'm changing the world here. Like, that's not it. But based on the feedback from our roofers, like we are making a
+[35:24] difference in their companies and their lives. Like we had our um we were at the IRE and we had our shingle and mingle event which I don't know who came up
+[35:32] with that name but it's a brilliant name.
+[35:33] It's a great name. I love it. I've been to a few of them.
+[35:36] Yeah. My board when we were presenting to the board of directors and we mentioned Shingle and Mingle and they started laughing like that is brilliant.
+[35:43] Um uh but anyways uh I um what was what was I lost my train of thought there. What was I saying?
+[35:51] Where we going next 10 years?
+[35:53] Yeah. I I like I want to be um I want to be here and because it the impact that we're having on roofers
+[36:01] is is real. So we were at the RE at the shingle event and one of the roofers said, "Hey, you're the CEO." Like yeah.
+[36:07] He goes, "Man, you're helping me put food on my table." It's like like I got a little teary like give me a
+[36:14] hug. like it was hearing stuff like that is like is just so cool and it's what you know makes those hard days worth it.
+[36:24] Um you know obviously we're building a company and you want to make money but what really gets me fired up and you
+[36:31] know keeps my energy high is like talking to roofers hearing how the difference we're making you know in their lives and their businesses like it
+[36:39] means a lot to me. So um I want to still be here for as long as possible as long as the board keeps me on. And I have a board of directors now that I report to,
+[36:47] but um we have no no plans to sell anytime soon. I mean, yes, we've raised venture capital, so ultimately there
+[36:56] should be some type of exit event. Um that exit event could be an IPO or a private acquisition, whether it's a strategic or a private equity firm or
+[37:04] whatever it is. But um we're trucking along, man. Like we're things are like you said, like we're just scratching the surface. We're kind of just getting
+[37:12] started. I hate that cliche saying, but um just so many Silicon Valley founders use it, but yeah, we're just getting
+[37:20] started, man. Like, we've got an amazing team behind us. We just kind of started building out this end to end operating
+[37:27] system and uh we've got a ton of users that absolutely love us. And so, um it's it's really exciting.
+[37:35] Absolutely. It is very exciting. And I I'm stoked just to be a part of it myself in a small way and to see everything continue to grow and develop.
+[37:43] And I can't wait to see 5 years, 10 years down the road what you do with this because it's it's amazing. It's
+[37:49] remarkable. And I do need to kind of go back in time as well. We're going to get ready to start winding down. I got about
+[37:56] 10 12 minutes left of of time before I got to get you out to the next appointment. That's the uh the CEO effect right there.
+[38:05] Going back in time. Okay. I've had people on here from all walks of life, different careers, different businesses, different industries. Everybody's had
+[38:13] that that breakthrough moment in their life where they're like, "You know what?
+[38:17] This was the right decision." You put it all on the line. You said, "Screw this.
+[38:22] I'm quitting my job. I've got a nice steady paycheck. I'm working for a good established roofing company. I am going
+[38:28] to get rid of that. I'm going to sell my home. I'm going to put everything I have in the middle and I'm going to start roofer with no guarantee that it was
+[38:36] going to be successful. And at that point in time, honestly, there were already a couple different options in the same same genre that you were getting into.
+[38:48] Obviously, there's got to be moments where you question your sanity. I would venture to guess it probably happens on an hourly basis, maybe a quarterly, you
+[38:56] know, and you get into this situation and you start thinking to yourself, "Holy cow, what have I done? Is this going to work?" I want to know this,
+[39:04] Richie Nelson, tell me about the moment that hit you when something happened and
+[39:10] you realized, "Yep, I think I'm on to something now. I think Rooper's going to be successful." Did you have that one singular moment that you can recall
+[39:18] where you thought, "You know what? It may still all implode at some point, but right now in this moment, I feel like I
+[39:25] have made the best choice ever of anybody on this planet.
+[39:30] It's a good question. So, there's been a few times where that happened and I'll share both. There's mainly two. Um, but
+[39:40] when I first started roofer, like when I was thinking about it, it took me months and I was going back and forth. I was like, I'm going to do it, I'm not going
+[39:48] to do it. It was, you know, I had just bought a condo, a house or condo in Toronto and so I had a mortgage and my
+[39:55] parents are like, you gota you got bills to pay da da da. I was young so I didn't, you know, I didn't have kids at the time. So, um, I had a lot of
+[40:04] responsibilities and so it was extremely nerve-wracking to think like I'm going to give up this paycheck. I'm going to
+[40:12] sell my house, everything I've been saving for to start this tech company and I'm not a technology entrepreneur,
+[40:17] not an engineer. But um I my biggest fear in life is looking back on my life
+[40:26] and I'm on my deathbed and this might sound cliche and having regret. The what
+[40:31] if terrifies me and when I think forward and so I thought, you know what, I'm
+[40:40] still young. I can bounce back. Like I'm just going to give it a go. Um, when I actually
+[40:47] quit my job, I had the biggest I one of the biggest panic attacks I've ever had.
+[40:54] I And it was, but you know was weird. It was not that I quit my job. It was I was
+[41:00] almost scared of it working. Like I was scared of success. And I couldn't I can't explain it. I was like, "What if
+[41:08] this blows up?" And like I don't know how to build a tech company. I don't know how to manage employees. Like I've never managed someone in my life. like what if this is massively successful?
+[41:16] So, there was there was that point and then when I got the first glimmer of like I'm on to something, this is
+[41:23] working. Um, it was after it wasn't my first customer. First customer was like kind of a referral from a real estate
+[41:31] friend. This was on the marketplace. Um it was I think after like maybe like 10
+[41:39] or so customers that I started getting referrals from the old the original 10 customers that we did and then it
+[41:46] started to snowball and then roofers are asking me like hey I like I would love I would be love to join this thing and so that's when I had that first glimmer of
+[41:54] like oh man I'm on to something then there was a bunch of roller coasters built in the marketplace like it it was there was a lot of challenges with it.
+[42:04] And then when we launched the measurement tool, when I saw the revenue go skyrocketing in that first month of
+[42:11] us launching the report service um to draw the roofs for the contractors, I was like, "Oh [ __ ] this is like this is
+[42:19] working." Like I've got real re like real data uh not real like revenue
+[42:25] coming in this quickly after we launched. Um, yeah, that was the second time. So, that was when we, you know,
+[42:34] when we launched the report service and it was like, hol, holy [ __ ] game on.
+[42:40] Yeah. Yeah. Yeah. And then there's been a lot of like glimmers of that as well, like as we continue to scale, you know, and you see, oh [ __ ] like we're now at
+[42:48] 3,000 monthly active companies, 5,000, like 10,000, like oh my god. um you know
+[42:55] and so there's a bunch of those uh glimmers of holy [ __ ] this is going to be huge and it is getting huge. Um but
+[43:05] yeah those are the two that I remember the most is after about 10 marketplace jobs and then I think the first month of launching the roofer report service.
+[43:14] I love it and and you can see it coming and it's like all right well here we go time to time to build something amazing and you've definitely done that. I I
+[43:23] can't say that enough. Um I I've got one final question and then one comment I'd like to make before we uh bid a due to
+[43:31] our fans here today. The question, you've got 15,000 users on Roofer now, which is a amazing accomplishment.
+[43:39] However, I know there are way more than 15,000 roofing companies in the world.
+[43:44] Let's say that somebody's watching this right now and they were maybe thinking about making a switch. Maybe they're still writing stuff down on a napkin at
+[43:51] the restaurant and and they're forgetting to order drip edge because they got chicken grease on it and they didn't see that part and they want to step into the the new millennium and
+[44:00] they say, "You know what? I like this guy. He seems very genuine. Um, doesn't come across as a douchebag or a guru or anything like that and I'd like to see
+[44:09] more about how I can maybe work with roofer. What are the best ways for someone to reach out to somebody at your team or have someone at your team reach
+[44:17] out to them to see what uh potentially they could do with you guys? So, the best thing to do is go to roofer.com, rfr.com.
+[44:28] Uh you can either talk to sales first um or you can sign up for free and you can try the software yourself um for free.
+[44:37] Uh that's important to me that you can get that value and see like oh this is actually a good fit for me before you commit to anything. So really if you're
+[44:45] the kind of person that wants to talk to sales, you can go to the website roofer.com. There's a button talk to sales. Um or you can uh just sign up and
+[44:53] start using it for free. And then also sale at that point sales will reach out to you. Um and if you want to talk to them, great. Um if not, you can ignore
+[45:01] them and say, "No, I'm just trying out the tool right now." No problem. But that is the best way uh to do it. Also, you can add me on Facebook and reach out
+[45:08] to me. I'm happy to chat always. It's Richie Nelson. R I A C H Y N L S O N. Um but yeah, those are the those are the two ways to do it.
+[45:18] I love it and I encourage everybody to do it. And when they reach out to you, don't ignore them. Don't say that you're not just trying it for free. Sign up because it'll be a game changer for you
+[45:27] and you'll thank us a year from now when you say, you know what, saw that on Keeping It Rio. And uh I'm always proud of the fact that people reach out and
+[45:35] and ask me about Roer. On a personal note, before we end this episode, two things. Number one, I want to thank you
+[45:42] and everybody at Roofer for the association that we have together. It was the most proud moment of my entire life when I got a contract for a
+[45:50] sponsorship deal with Roofer. And you guys have been my title sponsor on Keeping It Rio for four years now. I am
+[45:58] so proud to have that powered by Roofer down at the bottom and to tell people about it and to wear the hat and all that. You guys have been absolutely amazing. Um, being the roofer of the
+[46:06] month, like I said, this is probably a one-time only deal where the roofer of the month actually gets to interview the CEO, unless roofer decides to make some
+[46:13] kind of a deal out of it. But even a good idea.
+[46:16] We'll say, you know what, Chuck was the Chuck was the pioneer on that one. So, I'm super proud of that. And with this being episode 250, I just want to thank
+[46:25] every single person that's been on the show. I have had people from all over the world, from all walks of life. I've had, you know, magicians, NASCAR
+[46:35] drivers, professional fighters that 42 authors, 26 of them have been bestsellers. I've had entrepreneurs from
+[46:43] all different walks of life. I've had coaches, I've had people that have cheated on their husbands in the office and came on to tell me the story about it. Oh my god.
+
+[output truncated at 50000 of 51351 characters. Pass a larger max_chars (default 50000) to see more, or use read_page with a ref_id to focus on a smaller section.
