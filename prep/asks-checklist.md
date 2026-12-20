@@ -77,6 +77,7 @@ This is every request you made in the chat about this doc, with the chapter that
 | Why is Financing under Signed proposal and not the last step? (20 Dec) | Roofr in plain words: Why Financing sits under Signed proposal | Done |
 | List the weakest steps on my diagram: against the mission, then against rivals (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
 | Feature-set weak spots only, no critique of plan placement (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
+| Outbound name; why no photos yet; two-way QuickBooks and portal; back office for big roofers?; field strategy; analytics vs AI; financing; more AI (20 Dec) | Roofr in plain words: The weak spots, looked at closer | Done |
 
 ### Still open
 
