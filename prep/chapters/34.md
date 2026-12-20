@@ -75,6 +75,8 @@ This is every request you made in the chat about this doc, with the chapter that
 | How do Work orders, Change orders and photos work? Native or integrations (CompanyCam)? (20 Dec) | Roofr in plain words: How the build step works | Done |
 | Restyle the Miro board, top class, without touching my text (20 Dec) | Miro board | Done |
 | Why is Financing under Signed proposal and not the last step? (20 Dec) | Roofr in plain words: Why Financing sits under Signed proposal | Done |
+| List the weakest steps on my diagram: against the mission, then against rivals (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
+| Feature-set weak spots only, no critique of plan placement (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
 
 ### Still open
 
