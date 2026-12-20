@@ -68,6 +68,10 @@ This is every request you made in the chat about this doc, with the chapter that
 | Your notes: onboarding through Claude, branding from the website, agents, one system for everything (18 Dec) | Your ideas, one by one | Done |
 | Answer the questions in chapter 13 inside chapter 13 (19 Dec) | The four people: "Short answers to the questions above" | Done |
 | A short list of every idea to build or invest in, from the whole doc (20 Dec) | Everything to build, in one list | Done |
+| Check my Roofr system diagram, then draw a better one on Miro next to mine (20 Dec) | Roofr in plain words: The whole system on one page (also on the Miro board) | Done |
+| Instant Estimator shows twice; make the diagram text easier (20 Dec) | Fixed on the Miro board and in the picture | Done |
+| What is the difference between the Instant Estimator and the measurement report? (20 Dec) | Roofr in plain words: The whole system on one page | Done |
+| Is the Instant Estimator output the same as the measurement report? Use Roofr terms on the board (20 Dec) | Roofr in plain words: The whole system on one page; Miro board renamed to Roofr terms | Done |
 
 ### Still open
 
