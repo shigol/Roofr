@@ -72,6 +72,7 @@ This is every request you made in the chat about this doc, with the chapter that
 | Instant Estimator shows twice; make the diagram text easier (20 Dec) | Fixed on the Miro board and in the picture | Done |
 | What is the difference between the Instant Estimator and the measurement report? (20 Dec) | Roofr in plain words: The whole system on one page | Done |
 | Is the Instant Estimator output the same as the measurement report? Use Roofr terms on the board (20 Dec) | Roofr in plain words: The whole system on one page; Miro board renamed to Roofr terms | Done |
+| How do Work orders, Change orders and photos work? Native or integrations (CompanyCam)? (20 Dec) | Roofr in plain words: How the build step works | Done |
 
 ### Still open
 
