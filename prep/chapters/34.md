@@ -83,6 +83,10 @@ This is every request you made in the chat about this doc, with the chapter that
 | Are there really many roofers on paper or reports only, nowadays? (20 Dec) | Who Roofr serves: Where Roofr should bet | Done |
 | Challenge yourself (my critique of the grid) (20 Dec) | Who Roofr serves: Where Roofr should bet (replaced) | Done |
 | Segments are not mutually exclusive; simplify, company bets only, no growth tactics (20 Dec) | Who Roofr serves: Where Roofr should bet; Miro "Segments, simplified" | Done |
+| Is my Enterprise Ready branch correct? (20 Dec) | Everything to build: The same, in four big categories (crews split from enterprise, financing moved) | Done |
+| Work on my investment tree, big categories (20 Dec) | Everything to build: The same, in four big categories; Miro "Where to invest" | Done |
+| Remove enterprise; say exactly what multi-location firms need (20 Dec) | Everything to build: The same, in four big categories (Multi-location ready); What it would take, Step 2; Miro tree | Done |
+| Why separate growing teams and multi-location? Mention what's already supported, like single sign-on (20 Dec) | Everything to build: The same, in four big categories (merged into Ready for bigger roofers; has today vs add); What it would take, Step 2 item 8 | Done |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
