@@ -115,6 +115,7 @@ This is every request you made in the chat about this doc, with the chapter that
 | More jobs that pay is retention, not moving up; first sticky not a question (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done. Asked you whether to move the row to its own Retention line |
 | Questions too high-level: keep the scope of what we build inside each question (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done for Outreach, Financing, Homeowner experience |
 | Self-serve and hybrid are how we run activation, expansion and retention, not separate plays; biggest questions for those motions by segment (20 Dec) | Everything to build: Self-serve and hybrid are how, not what | Done in the doc. Board: asked whether to replace the two motion rows |
+| Add-ons as questions; Payments is not an add-on, Sites should be there (20 Dec) | Miro; Everything to build: The Add-ons row, as questions | Done |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
