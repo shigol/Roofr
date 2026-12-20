@@ -78,10 +78,11 @@ This is every request you made in the chat about this doc, with the chapter that
 | List the weakest steps on my diagram: against the mission, then against rivals (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
 | Feature-set weak spots only, no critique of plan placement (20 Dec) | Roofr in plain words: Where the feature set is weakest | Done |
 | Outbound name; why no photos yet; two-way QuickBooks and portal; back office for big roofers?; field strategy; analytics vs AI; financing; more AI (20 Dec) | Roofr in plain words: The weak spots, looked at closer | Done |
-| Challenge, fix and improve my segment grid (size x how digital) (20 Dec) | Who Roofr serves: Your segment grid, challenged | Done |
+| Challenge, fix and improve my segment grid (size x how digital) (20 Dec) | Who Roofr serves: Where Roofr should bet (replaced) | Done |
 | Fixed segment grid on the Miro board, next to mine (20 Dec) | Miro board: "Segments, fixed" | Done |
-| Are there really many roofers on paper or reports only, nowadays? (20 Dec) | Who Roofr serves: How big is each row? | Done |
-| Challenge yourself (my critique of the grid) (20 Dec) | Who Roofr serves: Challenging my own challenge | Done |
+| Are there really many roofers on paper or reports only, nowadays? (20 Dec) | Who Roofr serves: Where Roofr should bet | Done |
+| Challenge yourself (my critique of the grid) (20 Dec) | Who Roofr serves: Where Roofr should bet (replaced) | Done |
+| Segments are not mutually exclusive; simplify, company bets only, no growth tactics (20 Dec) | Who Roofr serves: Where Roofr should bet; Miro "Segments, simplified" | Done |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
