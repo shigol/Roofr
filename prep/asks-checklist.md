@@ -87,6 +87,16 @@ This is every request you made in the chat about this doc, with the chapter that
 | Work on my investment tree, big categories (20 Dec) | Everything to build: The same, in four big categories; Miro "Where to invest" | Done |
 | Remove enterprise; say exactly what multi-location firms need (20 Dec) | Everything to build: The same, in four big categories (Multi-location ready); What it would take, Step 2; Miro tree | Done |
 | Why separate growing teams and multi-location? Mention what's already supported, like single sign-on (20 Dec) | Everything to build: The same, in four big categories (merged into Ready for bigger roofers; has today vs add); What it would take, Step 2 item 8 | Done |
+| Read the job description: what else should the chart have? (20 Dec) | Everything to build: What the job posting adds to the tree | Done |
+| Add it, don't overdo it; activation and expansion matter most; a few rounds (20 Dec) | Miro: one new Expansion branch under Activation; Everything to build: On the board | Done |
+| "Next product at the right moment" is slop: best entry points, how data shows need? (20 Dec) | Everything to build: Expansion entry points, made concrete; Miro sticky rewritten | Done |
+| My three expansion ways (add-ons, reports to full system, $0 to subscription): challenge them (20 Dec) | Everything to build: Three ways to expand, after your challenge; Miro Expansion branch | Done |
+| What does the job ad say (about expansion)? (20 Dec) | Everything to build: What the posting itself says | Done |
+| Put the posting's three duties (hybrid, activation and expansion, self-serve revenue) in the chart (20 Dec) | Miro tree green rows; Everything to build: The board, built on the posting | Done |
+| What does "Reports users to the full system" mean? (20 Dec) | Everything to build: The board, built on the posting (renamed "From buying reports to running jobs") | Done |
+| Design Expansion consistently with the core rows (20 Dec) | Miro: Expansion forks Move up / Add-ons, like Ready for bigger roofers | Done |
+| Should moving up include value across the roofer's whole lifecycle? Is "the right moment" shallow? (20 Dec) | Everything to build: Moving up is more than the right moment; Miro Move up row | Done |
+| "Run the whole job" / "Grow with the business" feel like slop, not actionable, repeat the How (20 Dec) | Everything to build: Moving up is more than the right moment (Fix the step they skip; Set up the team as it grows) | Done |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
