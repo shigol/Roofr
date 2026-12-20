@@ -97,6 +97,23 @@ This is every request you made in the chat about this doc, with the chapter that
 | Design Expansion consistently with the core rows (20 Dec) | Miro: Expansion forks Move up / Add-ons, like Ready for bigger roofers | Done |
 | Should moving up include value across the roofer's whole lifecycle? Is "the right moment" shallow? (20 Dec) | Everything to build: Moving up is more than the right moment; Miro Move up row | Done |
 | "Run the whole job" / "Grow with the business" feel like slop, not actionable, repeat the How (20 Dec) | Everything to build: Moving up is more than the right moment (Fix the step they skip; Set up the team as it grows) | Done |
+| From the pricing page: what pushes Measure+ to Essentials, and Essentials to Scale? (20 Dec) | Everything to build: What the price page says pushes a roofer up | Done |
+| Is more jobs the main lever to Essentials, and is Scale just company growth? (20 Dec) | Everything to build: Is "more jobs" the lever? | Done |
+| One sticky per plan move, with how we prepare and why, not just triggers (20 Dec) | Miro Move up row; Everything to build: One sticky per plan step | Done |
+| Use simple language; the board looks broken (20 Dec) | Miro stickies rewritten short, overlap fixed; Everything to build: One sticky per plan step | Done |
+| No shallow ideas, just a general direction per plan step (20 Dec) | Miro Move up stickies; Everything to build: One direction per plan step | Done |
+| Do a few rounds, add numbers (20 Dec) | Miro plan stickies; Everything to build: One direction per plan step, with numbers | Done |
+| What is the key hypothesis to test for each plan upgrade? (20 Dec) | Everything to build: The key hypothesis for each upgrade | Done |
+| Explain Measure+ to Essentials: what are "the money steps"? (20 Dec) | Everything to build: What "the money steps" means, with one roofer | Done |
+| "Payments add ~$80 per $20K job": what does it mean? (20 Dec) | Everything to build: What "payments add about 80 dollars per job" means | Done |
+| More rounds: state plan steps as an area I'll experiment with, not obvious adoption; what do the numbers mean? (20 Dec) | Everything to build: Plan steps as areas to experiment, and what the numbers mean; Miro plan stickies | Done |
+| "Price or speed" is obvious, Measure+ is both (20 Dec) | Everything to build: Plan steps as areas to experiment (why heavy buyers stay on Starter) | Done |
+| "Measure+ reports are cheaper and faster, so why do heavy buyers stay?" Is it correct? (20 Dec) | Everything to build: Plan steps as areas to experiment (cheaper per report, 19+ a month; staying is an assumption) | Done |
+| Improve the next two stickies (To Essentials, Essentials to Scale) (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done |
+| Phrase the plan-step and Activation stickies as open research questions, no "how many"; Catalog from lists roofers already have (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done |
+| "Setup done for them" must say we scrape their systems; phrase the More jobs that pay row as questions too (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done |
+| More jobs that pay is retention, not moving up; first sticky not a question (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done. Asked you whether to move the row to its own Retention line |
+| Questions too high-level: keep the scope of what we build inside each question (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done for Outreach, Financing, Homeowner experience |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
