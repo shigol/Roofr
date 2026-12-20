@@ -67,6 +67,7 @@ This is every request you made in the chat about this doc, with the chapter that
 | Rank everything Roofr does for its AI connector: what first, what last, in a table (19 Dec) | AI: "What the MCP should cover first, and last" | Done |
 | Your notes: onboarding through Claude, branding from the website, agents, one system for everything (18 Dec) | Your ideas, one by one | Done |
 | Answer the questions in chapter 13 inside chapter 13 (19 Dec) | The four people: "Short answers to the questions above" | Done |
+| A short list of every idea to build or invest in, from the whole doc (20 Dec) | Everything to build, in one list | Done |
 
 ### Still open
 
