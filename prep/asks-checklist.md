@@ -116,12 +116,23 @@ This is every request you made in the chat about this doc, with the chapter that
 | Questions too high-level: keep the scope of what we build inside each question (20 Dec) | Miro; Everything to build: Plan steps as areas to experiment | Done for Outreach, Financing, Homeowner experience |
 | Self-serve and hybrid are how we run activation, expansion and retention, not separate plays; biggest questions for those motions by segment (20 Dec) | Everything to build: Self-serve and hybrid are how, not what | Done in the doc. Board: asked whether to replace the two motion rows |
 | Add-ons as questions; Payments is not an add-on, Sites should be there (20 Dec) | Miro; Everything to build: The Add-ons row, as questions | Done |
+| Is the homeowner experience retention? What value would disappear if the roofer left Roofr? (21 Dec) | Miro; Everything to build: Is the homeowner experience retention? | Done |
+| Is Financing retention? Put it where it fits (21 Dec) | Miro; Everything to build: Financing is expansion, not retention | Done |
+| Add-on questions sound bad, these features already exist; what were the statements before (21 Dec) | Miro; Everything to build: The Add-ons row, as questions | Done: back to the buying moment, as questions |
+| Stickies with a question should say "Research" (21 Dec) | Miro | Done on all question stickies |
+| Add-ons: hypotheses on how to expand the value of each add-on (21 Dec) | Miro; Everything to build: The Add-ons row | Done |
+| AI Receptionist overlaps Outreach (21 Dec) | Miro; The Add-ons row | Done: Receptionist kept to incoming calls |
+| What other marketing can the Site do? (21 Dec) | Everything to build: What else the Site could do for marketing | Done |
+| Phrase Sites as growing lead generation value: video reviews, pages for real jobs (21 Dec) | Miro; The Add-ons row | Done |
+| AI Receptionist: record, transcribe, document all customer and team conversations; the three add-ons as research, not hypotheses (21 Dec) | Miro; The Add-ons row | Done. Asked whether to merge with Every conversation captured |
 | What Roofr needs to be ready for many crews and for enterprise (20 Dec) | What Roofr doesn't cover for big roofers: What it would take | Done |
 
 ### Still open
 
 | Your ask | Status |
 |---|---|
-| "Why can't I add a team member before a payment method?" (18 Dec) | Open. Roofr's pricing page says every plan has unlimited users. Testing the signup needs a new Roofr account, which I won't create without your OK |
+| "Why can't I add a team member before a payment method?" (18 Dec) | Done. The 21 Dec test account showed it: invites need a card ("Add payment method to enable invitations"), although Starter lists unlimited users. See Everything to build: What a new roofer sees at signup |
 | "Every PM pushes PRs" and leading by example (18 Dec) | Done in Your ideas: "A faster team", marked as your idea, not Roofr's words |
 | Remote work confirmed in writing (18 Dec) | Yours to handle with the recruiter. Not in the doc on purpose |
+| A simple flowchart on how we score accounts, with Roofr context and best practices, on Miro (21 Dec) | Done: Miro under the investment tree, and Everything to build: How we score accounts, as a flowchart |
+| Scoring: explain what each input is, what pushes it up or down, who acts on high fit; fit it to Roofr, simple, readable, a 2x2, one sticky per dimension, no numbers, tied to our segments; "tries and fails" means needs help; deposit in Roofr means already on a plan; recheck every sticky; enrich from email and company (news, LinkedIn); detect and help roofers who fail the core activation flow; a clear PLS model where the data decides the treatment; enrichment as a step (21 Dec) | Done: Miro flowchart rebuilt, and Everything to build: How we score accounts, as a flowchart |
