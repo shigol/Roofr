@@ -137,3 +137,20 @@ This is every request you made in the chat about this doc, with the chapter that
 | A simple flowchart on how we score accounts, with Roofr context and best practices, on Miro (21 Dec) | Done: Miro under the investment tree, and Everything to build: How we score accounts, as a flowchart |
 | Scoring: explain what each input is, what pushes it up or down, who acts on high fit; fit it to Roofr, simple, readable, a 2x2, one sticky per dimension, no numbers, tied to our segments; "tries and fails" means needs help; deposit in Roofr means already on a plan; recheck every sticky; enrich from email and company (news, LinkedIn); detect and help roofers who fail the core activation flow; a clear PLS model where the data decides the treatment; enrichment as a step (21 Dec) | Done: Miro flowchart rebuilt, and Everything to build: How we score accounts, as a flowchart |
 | What to do for low fit, strong signals, stuck (21 Dec) | Done: Everything to build, scoring model, the action |
+| Make the stuck signs clear, as signals not fixes (21 Dec) | Done: Everything to build, scoring model, row C (stuck or not stuck) |
+| Both small-team cells are main bets; the rival-CRM one is harder (21 Dec) | Done: Your segment grid; Everything to build; Miro grid |
+| Multi-location: unlock next, critical for growth, needs core work (21 Dec) | Done: Your segment grid; Miro grid |
+| Go over the entire board: what am I missing (21 Dec) | Done: Everything to build, "What the Miro board still misses" |
+| Align styling across the board so it reads as one piece (21 Dec) | Done on Miro: one text format (bold title, then underlined labels), typos fixed, nothing moved |
+| Add presumed activation metric, weekly engagement, NSM (21 Dec) | Done: Miro "How we measure growth"; Everything to build |
+| Add expansion and churn-risk signs for paying accounts, and the playbook (21 Dec) | Done: Miro rows D, E, Playbook; Everything to build |
+| What is missing for self-serve? (21 Dec) | Done: Everything to build, "What is missing for self-serve, explained" |
+| Best way to add self-serve without overwhelming (21 Dec) | Done: one "Upgrade moment" line on each Move up sticky |
+| What is adoption? Quick metrics section: what we track on the dashboard (21 Dec) | Done: Miro "Metrics: the growth dashboard"; Everything to build |
+| Add the upgrade suggestions to the board (21 Dec) | Done: "Upgrade moment" lines on Move up; dashboard sticky 7 |
+| NSM: total, not weekly or a percent; what is the email in Enrich (21 Dec) | Done: Miro North Star "total value of jobs signed in Roofr"; Enrich line clarified |
+| Engagement and retention should move together (21 Dec) | Done: side by side on the dashboard, Retention defined as still engaged weekly |
+| I do not understand the "also" part (21 Dec) | Done: "Main metric" and "Sub-metric" on all 8 dashboard stickies |
+| Separate new-customer scoring from existing-customer expansion and churn; is the playbook needed? (21 Dec) | Done: Miro "Existing customers: expand or save"; playbook rewritten as 4 cases + learn + prove |
+| Playbook: does it relate vertically to the stickies? How to read it? (21 Dec) | Done: rebuilt as a 2x2 (expansion sign x churn risk) + Learn + Prove it |
+| Are you sure about it? / Simplify it a lot (21 Dec) | Done: roles checked in kb (CSM 5 pages, account manager 57); each row now ends with one action (grow / save); asked whether to delete the 4 extra stickies |
